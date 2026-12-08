@@ -90,24 +90,12 @@ WP_JOB_REST_BASE = os.environ.get("WP_JOB_REST_BASE", "job-listings").strip("/")
 # 1 = stop the run (exit code 2) when WordPress preflight fails, so no jobs are consumed.
 WP_ABORT_ON_PREFLIGHT_FAIL = os.environ.get("WP_ABORT_ON_PREFLIGHT_FAIL", "1") != "0"
 WP_BASE      = WP_URL
-WP_API_BASE  = f"{WP_BASE}/wp-json/wp/v2"     # may be reassigned by wp_preflight()
+WP_API_BASE  = WP_BASE if WP_BASE.endswith("/wp-json/wp/v2") else f"{WP_BASE}/wp-json/wp/v2"     # may be reassigned by wp_preflight()
 WP_JOBS_URL  = f"{WP_API_BASE}/{WP_JOB_REST_BASE}"
 WP_MEDIA_URL = f"{WP_API_BASE}/media"
 WP_PREFLIGHT_ERROR = ""                        # human-readable reason when WP posting is disabled
 
 # Cloudflare Bot Fight Mode allow-list header, only attached to requests to the WP host
-if INTERNAL_BOT_KEY:
-    _wp_host_hint = WP_URL.split("//")[-1].split("/")[0]
-    _orig_session_request = requests.Session.request
-
-    def _internal_auth_patched_request(self, method, url, *args, **kwargs):
-        if _wp_host_hint and _wp_host_hint in str(url):
-            headers = dict(kwargs.get("headers") or {})
-            headers.setdefault("X-Internal-Auth", INTERNAL_BOT_KEY)
-            kwargs["headers"] = headers
-        return _orig_session_request(self, method, url, *args, **kwargs)
-
-    requests.Session.request = _internal_auth_patched_request
 
 # ── Mistral (optional) ───────────────────────────────────────────────────────
 MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY", "")
@@ -1765,11 +1753,11 @@ def _wp_auth_headers():
 
 def _wp_get(path, params=None):
     return requests.get(path, params=params, headers=_wp_auth_headers(),
-                        auth=(WP_USER, WP_PASSWORD), timeout=15, verify=False)
+                        auth=(WP_USER, WP_PASSWORD), timeout=15, allow_redirects=False)
 
 def _wp_post(path, json_data):
     return requests.post(path, json=json_data, headers=_wp_auth_headers(),
-                         auth=(WP_USER, WP_PASSWORD), timeout=20, verify=False)
+                         auth=(WP_USER, WP_PASSWORD), timeout=20, allow_redirects=False)
 
 def _wp_json(r, context=""):
     if not r.content:
@@ -1841,7 +1829,7 @@ def _preflight_at(api):
     """Check one REST base. Returns (ok, reason, jobs_url)."""
     hdrs, auth = _wp_auth_headers(), (WP_USER, WP_PASSWORD)
     try:
-        r = requests.get(f"{api}/types", headers=hdrs, auth=auth, timeout=15, verify=False)
+        r = requests.get(f"{api}/types", headers=hdrs, auth=auth, timeout=15, allow_redirects=False)
     except requests.RequestException as e:
         return False, f"CONNECTION ERROR reaching {api}: {type(e).__name__}: {e}", ""
     if r.status_code != 200:
@@ -1854,7 +1842,7 @@ def _preflight_at(api):
 
     try:
         me = requests.get(f"{api}/users/me", params={"context": "edit"}, headers=hdrs,
-                          auth=auth, timeout=15, verify=False)
+                          auth=auth, timeout=15, allow_redirects=False)
     except requests.RequestException as e:
         return False, f"CONNECTION ERROR on {api}/users/me: {type(e).__name__}: {e}", ""
     if me.status_code != 200:
@@ -1879,7 +1867,7 @@ def _preflight_at(api):
         seen.add(rb)
         try:
             rr = requests.get(f"{api}/{rb}", params={"per_page": 1}, headers=hdrs,
-                              auth=auth, timeout=15, verify=False)
+                              auth=auth, timeout=15, allow_redirects=False)
         except requests.RequestException as e:
             tried.append(f"{rb}: {type(e).__name__}")
             continue
@@ -2016,7 +2004,7 @@ def post_job_to_wordpress(job):
                 up_h["Content-Disposition"] = f'attachment; filename="{fn}"'
                 up_h["Content-Type"] = ct
                 up_r = requests.post(WP_MEDIA_URL, headers=up_h, data=img_r.content,
-                                     auth=(WP_USER, WP_PASSWORD), timeout=20, verify=False)
+                                     auth=(WP_USER, WP_PASSWORD), timeout=20, allow_redirects=False)
                 if up_r.status_code in (200, 201):
                     up_data = _wp_json(up_r, "media upload")
                     if up_data:
@@ -2058,7 +2046,7 @@ def post_job_to_wordpress(job):
     for attempt in range(3):
         try:
             r = requests.post(WP_JOBS_URL, json=payload, headers=h, auth=(WP_USER, WP_PASSWORD),
-                              timeout=20, verify=False)
+                              timeout=20, allow_redirects=False)
         except requests.RequestException as e:
             last_err = f"CONNECTION ERROR: {type(e).__name__}: {e}"
             log_.error(f"WP post attempt {attempt+1}/3 - {last_err}")
