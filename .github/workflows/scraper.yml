@@ -60,5 +60,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: jobs_output
-          path: jobs_output.xlsx
+          path: |
+            jobs.csv
+            jobs_output.xlsx
           if-no-files-found: ignore
