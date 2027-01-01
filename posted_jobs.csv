@@ -1,550 +1,797 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-Operations Support Officer,Full Time,,,Blantyre,,2026-12-31,2027-01-13,"VACANCIES ADVERTISEMENT
-Operations Support Officer
-Overview
-ELMAC Security Services
-is looking for a reliable, hands-on
-Operations Support Officer
-to oversee day-to-day guard force deployment, client relationships, and regulatory compliance in the southern region. Reporting to the Operations Manager, this role will enforce company Standard Operating Procedures (SOPs), coordinate site patrols and rapid response, keep staffing levels aligned with client contracts, and maintain discipline across field personnel.
+Digital Health and Informatics Officer,fixed contract,,,"Lilongwe, Malawi",,,2027-01-06,"Company Description
+How will you fight for an AIDS-free generation?
+The Digital Health and Informatics Officer will provide technical and operational support to the Ministry of Health in strengthening, implementing and sustaining digital health information systems, database management processes, business intelligence solutions and geospatial analytics. Working under the guidance of the Digital Health and Informatics Manager, the Officer will support the administration, maintenance, integration and utilization of electronic medical records (EMRs), the Central Data Repository (CDR) and other relevant health information systems.
+The position will contribute to strengthening government capacity in health informatics through hands-on technical support, data management, database administration, data analytics, visualization, GIS applications and capacity building. The Officer will also support the transition of supported digital health systems and associated technical functions to MOH ownership through documentation, mentorship and knowledge transfer to national, district and facility-level personnel
+Job Description
+Key responsibilities
+Health Information Systems Strengthening and MOH Transition
+Provide day-to-day technical support to MOH in the implementation, administration and maintenance of digital health information systems, including EMRs, CDR and other relevant health information platforms.
+Support system configuration, user administration, troubleshooting and resolution of routine technical issues in collaboration with MOH technical teams and system developers.
+Assist in identifying system gaps, documenting technical requirements and following up on implementation of agreed system improvements.
+Support integration and interoperability of health information systems to facilitate data exchange, consolidation and reporting.
+Support the implementation of system management procedures, technical guidelines and standard operating procedures (SOPs).
+Document system configurations, technical processes, troubleshooting procedures and other relevant system management activities.
+Support MOH personnel in the day-to-day management and maintenance of supported health information systems.
+Database Management and Business Intelligence
+Support the development, administration, maintenance and optimization of databases, data repositories and data warehouses.
+Develop and maintain SQL queries, database scripts and other data management solutions to support routine data processing and reporting.
+Support data extraction, transformation and loading (ETL) processes to facilitate data integration and consolidation across different health information systems.
+Develop, maintain and update automated dashboards, reports and business intelligence applications using Power BI and other appropriate tools.
+Support data modelling, data validation and development of data structures to meet reporting and analytical requirements.
+Conduct routine data quality checks, including completeness, consistency, accuracy, validation and reconciliation of data across supported systems.
+Support the preparation of routine and ad hoc reports to meet MOH and programme reporting requirements.
+Maintain technical documentation relating to databases, data models, ETL processes, dashboards and reporting solutions.
+Data Analytics, Visualization and Utilization
+Conduct routine and advanced analysis of health information to identify trends, performance gaps, data anomalies and opportunities for programme improvement.
+Develop and maintain data visualizations, dashboards, analytical reports and other information products to support evidence-based decision-making.
+Support the analysis and interpretation of health programme data and translate findings into actionable information for MOH technical teams.
+Support the preparation of analytical reports, presentations and data summaries for national and subnational performance reviews.
+Provide technical support during data review meetings and other data utilization activities at national, district and facility levels.
+Support the use of routine health information for programme monitoring, planning, resource allocation and performance improvement.
+Geographic Information Systems (GIS) and Geospatial Analytics
+Support the compilation, organization and maintenance of geographic datasets, including health facility coordinates, administrative boundaries, population data and other relevant spatial information.
+Develop and maintain GIS databases, maps and geospatial visualization products using ArcGIS, QGIS and other appropriate applications.
+Conduct spatial analysis to identify geographic variations in health service coverage, programme performance, service availability and resource distribution.
+Prepare maps, spatial reports and other geospatial products to support health planning and decision-making.
+Support the integration of geospatial information with routine health information systems and dashboards.
+Provide hands-on technical support and mentorship to MOH personnel in the use of GIS applications and geospatial data management.
+Maintain documentation of GIS datasets, applications, analyses and related technical processes.
+Capacity Building, Mentorship and Knowledge Transfer
+Provide hands-on technical support, coaching and mentorship to MOH personnel at national, district and facility levels in health informatics and data management.
+Support the delivery of training in database management, data analytics, business intelligence, GIS and health information system administration.
+Develop and update training materials, technical manuals, user guides, SOPs and other knowledge management products.
+Support MOH technical personnel in independently administering, maintaining and troubleshooting supported health information systems.
+Document technical processes, lessons learned and good practices to facilitate knowledge transfer and institutional continuity.
+Participate in assessments of technical capacity gaps and support implementation of appropriate capacity-strengthening interventions.
+Provide follow-up support to personnel following training to promote practical application of acquired skills.
+Blended and eLearning Platform Implementation
+Support the establishment, rollout and day-to-day implementation of the blended and eLearning platform in collaboration with relevant national, district and facility stakeholders.
+Coordinate facility-level activities related to platform registration, user onboarding and enrollment of eligible health workers.
+Support health facilities in accessing learning resources, devices and internet connectivity required for online and blended learning.
+Liaise with district and national trainers to facilitate delivery of eLearning modules and blended learning sessions.
+Provide first-line technical support to users experiencing platform access, registration, navigation and other technical challenges.
+Monitor learner registration, participation, progress, assessments, course completion and certification.
+Compile and maintain platform utilization and learner performance data.
+Prepare periodic implementation updates and reports, documenting challenges, user feedback and lessons learned to inform improvements.
+G. Coordination, Technical Assistance and Reporting
+Work closely with MOH departments, district health management teams, health facilities and other implementing partners in implementing assigned digital health and informatics activities.
+Participate in relevant technical working groups, coordination meetings and other stakeholder engagements as required.
+Support the implementation and rollout of digital health solutions and other agreed technical interventions.
+Contribute to the development and implementation of annual work plans, activity schedules and technical deliverables.
+Prepare timely monthly and quarterly activity reports, technical updates and other assigned reports.
+Track progress against assigned activities and milestones, documenting achievements, implementation challenges and recommendations.
+Maintain effective communication with relevant stakeholders to facilitate timely implementation of assigned activities.
+Perform other duties as assigned by the supervisor.
+
+Qualifications
+
+Education
+Bachelor’s degree in Information Technology, Computer Science, Health Informatics, Health Information Systems, Geography, Geographic Information Science, Statistics, Public Health or a related field.
+Additional training or certification in database management, data analytics, business intelligence or GIS will be an added advantage.
+Experience
+At least three (3) years of relevant professional experience in health informatics, health information systems, database management, data analytics or business intelligence.
+Demonstrated experience supporting the implementation, administration and maintenance of electronic health information systems, preferably within the public health sector.
+Practical experience in database development and management using MS SQL Server, MS Access or other relational database management systems.
+Demonstrated proficiency in Power BI, including data modelling, DAX, Power Query and dashboard development.
+Experience in SQL programming, data extraction, transformation and loading (ETL) processes.
+Experience in developing automated dashboards, reports and data visualization products.
+Practical experience using GIS applications, particularly Esri ArcGIS and/or QGIS.
+Experience in data quality assurance, data validation, reconciliation and management of health information.
+Experience providing technical support, training or mentorship to health information system users and government personnel.
+Familiarity with national health information systems and digital health initiatives will be an added advantage.
+Technical Knowledge and Skills
+Good understanding of database management, development, administration and optimization.
+Proficiency in SQL programming and database management tools.
+Practical skills in data analytics, visualization and business intelligence, particularly Power BI.
+Knowledge of data extraction, transformation and loading processes and data integration.
+Ability to develop dashboards, automated reports and analytical data products.
+Knowledge of GIS databases, spatial analysis, mapping and geospatial visualization.
+Understanding of electronic medical records, health information systems and interoperability principles.
+Knowledge of data quality assurance, data validation, metadata management and reporting processes.
+Understanding of data protection, confidentiality, security and health information governance principles.
+Additional Information
+Core competencies
+
+Strong analytical, problem-solving and troubleshooting skills.
+Good technical skills and ability to translate user requirements into practical digital health and data management solutions.
+Excellent communication, interpersonal and teamwork skills.
+Ability to work collaboratively with government institutions and multidisciplinary technical teams.
+Good training, coaching and mentorship skills.
+Strong documentation, reporting and knowledge management skills.
+Attention to detail and commitment to data quality and accuracy.
+Good organizational skills and ability to manage multiple assignments and meet deadlines
+.
+Ability to work independently, demonstrate initiative and deliver assigned tasks with minimal supervision.
+Commitment to government ownership, institutional capacity strengthening and sustainability of health information systems.
+Current EGPAF staff members are encouraged to apply.
+This position will close on 6th January, 2027",https://jobs.smartrecruiters.com/HealthXPartners/3743990017674726-digital-health-and-informatics-officer?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73,,Elizabeth Glaser Pediatric AIDS Foundation (EGPAF),https://careersmw.com/wp-content/uploads/2026/12/EGPAF.gif,,,,https://jobs.smartrecruiters.com,,,https://careersmw.com/job/220231/,,
+Various Vacancies,full time 2,,,"Blantyre, Malawi",,,2027-01-07,"WE ARE EXPANDING!
+EXCITING CAREER OPPORTUNITIES AT IBCC MEDICAL GROUP
+Be Part of Our Growth. Make a Difference. Build Your Career.
+BCC Medical Group is proud to announce the expansion of its healthcare services through the establishment of two new facilities: the
+IBCC Retina Centre
+and the
+IBCC Accommodation Centre
+.
+Building on the foundation of the
+International Blantyre Cancer Centre
+and the
+IBCC Diagnostic and Medical Imaging Centre
+, this expansion represents another significant step in our commitment to advancing access to quality, specialised and patient-centred healthcare services in Malawi.
+The
+IBCC Retina Centre
+is a newly established, state-of-the-art specialist eye-care facility dedicated to the diagnosis, medical treatment and surgical management of ophthalmic conditions, with particular emphasis on vitreoretinal diseases and disorders.
+Equipped with advanced diagnostic and treatment technologies, the Centre will provide a comprehensive range of ophthalmic services, including cataract and glaucoma management, spectacle prescription, specialised retinal investigations and surgical interventions. Its advanced diagnostic capabilities include Optical Coherence Tomography Angiography (OCTA), B-scan ultrasonography, fundus photography, fluorescein angiography, fundus autofluorescence, perimetry and various laser treatments, among others.
+The
+IBCC Accommodation Centre
+complements our medical services by offering modern, comfortable accommodation, nutritious dining, exceptional hospitality and professional nursing care to patients undergoing cancer treatment, retinal surgery and other specialised medical procedures within IBCC Medical Group.
+YOUR NEXT CAREER OPPORTUNITY STARTS HERE!
+As we expand, we invite applications from
+suitably qualified, experienced, passionate and dedicated professionals
+to join our growing team and contribute to our vision of excellence in healthcare and patient service.
+1. VITREORETINAL (VR) SURGEON
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology
 
 Key Responsibilities
 
-Guard Force & Shift Management: Coordinate deployments, manage leave/relieving schedules, and reconcile monthly manpower against active contracts.
-Compliance & Policy Enforcement: Enforce company rules, safety standards, and client-specific security protocols across all sites.
-Client Relations: Act as a primary operational contact, address concerns promptly, and conduct site surveys or risk assessments.
-Training & Investigations: Support onboarding/refresher training for officers and assist with incident investigations (including liaison with police or relevant authorities when required).
-Fleet & Equipment Oversight: Monitor operational vehicles/motorcycles and track uniforms, radios, and site equipment.
+Diagnose and manage vitreous and retina disorders.
+Perform surgical procedures as indicated, within the limits of approved clinical standard operating guidelines.
+Conduct pre-operative assessments, obtain informed consent and provide post-operative care.
+Monitor patients’ progress and arrange appropriate follow-up.
+Work collaboratively with other specialists and healthcare professionals.
+Participate in and be the clinical lead in the delivery of comprehensive ophthalmic care, clinical audits, quality assurance and patient safety initiatives.
+Minimum
 
-Requirements
+Qualifications and Experience
 
-&
+MBBS or an equivalent recognized basic medical qualification.
+Recognized postgraduate qualification in Ophthalmology, the equivalent of a Master of Medicine in Ophthalmology (MMed Ophth).
+Fellowship or equivalent recognized subspecialty training in Vitreoretinal Surgery.
+Professional registration and up-to-date practice licenses with relevant regulatory authorities as indicated; or eligibility to obtain these before appointment.
+Demonstrable experience in diagnosing and managing retinal and vitreous disorders, including surgical management.Affiliation to regional or international ophthalmic organizations or networks, especially in retina will be an added advantage.
+Minimum of 5 years working experience in a similar position
+2. GENERAL OPHTHALMOLOGIST SURGEON (PHACO- COMPETENT)
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology
 
-Qualifications
+Key Responsibilities
 
-Education:
-MSCE (or equivalent); a Diploma/Certificate in Security Studies or Security Management is an advantage.
-Experience:
-At least 3–5 years in commercial security operations or supervision; prior service with the Malawi Defence Force, Malawi Police Service, or Prison Service is an added advantage.
-Motor Cycle Riding License is a must
-Skills & Readiness:
-Strong written/verbal communication, basic computer/Microsoft Office skills, clean criminal record, and physical fitness for field inspections and irregular hours.
-Additional Information
-Location:
-Blantyre
-Application Deadline:
-13th January 2027
+Conduct comprehensive ophthalmic consultations, examinations and draw diagnoses.
+Develop appropriate treatment plans for patients with eye conditions in accordance with approved standard guidelines.
+Perform surgeries for common eye conditions as indicated; and for cataract, phacoemulsification cataract surgery;
+Conduct pre-operative assessments and provide post-operative care and follow-up.
+Identify and manage complications or refer patients where indicated.
+Maintain accurate clinical records and participate in quality improvement activities.
+Minimum
 
-How to Apply
+Qualifications and Experience
 
-Interested candidates meeting the required skills and experience should submit their application and curriculum vitae via email to info@elmacsecurity.com or hand-deliver them to ELMAC Security Head Office located at Sanjika / Fargo Road, opposite 2nd gate of Sanjika Palace, Blantyre.",info@elmacsecurity.com,,Website ELMAC Security Services,https://jobsearchmalawi.com/wp-content/uploads/job-manager-uploads/company_logo/2026/09/elmac-back.jpg,,,,,,,https://jobsearchmalawi.com/job/elmac-security-services-blantyre-full-time-operations-support-officer/,,
-Operations Manager,Full Time,,,Malawi,,16 seconds ago,,"VACANCY – OPERATIONS MANAGER
-Organisation:
-Farm Rite Products Company Limited
-Location:
-Company Farm & Factory Sites
-Reports to:
-Managing Director / CEO
-ABOUT THE COMPANY
-Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.
-The company is inviting applications from qualified, motivated and results-oriented candidates to fill the position of Operations Manager.
-KEY DUTIES AND RESPONSIBILITIES
-Oversee day-to-day operations of the farm and production facilities.
-Coordinate production planning, inventory and logistics between sites.
-Drive operational efficiency, cost control and safety standards.
-Supervise Farm Manager, Factory Managers and related supervisors.
-Ensure production targets, quality standards and delivery schedules are met.
-Identify operational bottlenecks and implement continuous improvement initiatives.
-REQUIRED QUALIFICATIONS AND EXPERIENCE
-Bachelor’s degree in Agriculture, Industrial Engineering, Operations Management or a related field.
-Minimum of 5 years’ experience in operations or production management, preferably in agribusiness or manufacturing.
-Strong planning, problem-solving and people-management skills.
-Knowledge of lean management and continuous improvement methods will be an added advantage.
-HOW TO APPLY
-Interested candidates should submit the following documents:
-Detailed Curriculum Vitae (CV).
-Copies of relevant academic and professional certificates.
-Cover letter clearly indicating the position applied for.
-Applications should be sent to:
-Email:
-admin@farmriteproductsltd.com
-Email Subject:
-OPERATIONS MANAGER
-CLOSING DATE
-15 January 2027
-Only shortlisted candidates will be contacted.
-Farm Rite Products Company Limited is an equal opportunity employer.",admin@farmriteproductsltd.com,,Farm Rite Products Company Limited,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,"Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.",https://jobsearchmalawi.com/job/operations-manager-4/,,
-Farm Manager,Full Time,,,Malawi,,2026-12-31,,"VACANCY – FARM MANAGER
-Organisation:
-Farm Rite Products Company Limited
-Location:
-Company Farm
-Reports to:
-Operations Manager
-ABOUT THE COMPANY
-Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.
-The company is inviting applications from qualified, motivated and results-oriented candidates to fill the position of Farm Manager.
-KEY DUTIES AND RESPONSIBILITIES
-Plan and execute seasonal crop programmes, including legumes and rotational crops.
-Manage field labour, machinery and agricultural inputs to achieve optimal yields and quality.
-Maintain farm records, soil health and basic agronomic practices.
-Ensure compliance with organic and sustainable farming standards.
-Oversee irrigation, pest and disease monitoring, and harvesting operations.
-Coordinate with processing units to ensure timely delivery of raw materials.
-REQUIRED QUALIFICATIONS AND EXPERIENCE
-Diploma in Agriculture, Agronomy or Crop Science.
-3–5 years of practical farm management experience.
-Competence in labour supervision and basic farm machinery.
-Understanding of organic or sustainable farming practices will be an added advantage.
-HOW TO APPLY
-Interested candidates should submit the following documents:
-Detailed Curriculum Vitae (CV).
-Copies of relevant academic and professional certificates.
-Cover letter clearly indicating the position applied for.
-Applications should be sent to:
-Email:
-admin@farmriteproductsltd.com
-Email Subject:
-FARM MANAGER
-CLOSING DATE
-15 January 2027
-Only shortlisted candidates will be contacted.
-Farm Rite Products Company Limited is an equal opportunity employer.",admin@farmriteproductsltd.com,,Farm Rite Products Company Limited,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,"Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.",https://jobsearchmalawi.com/job/farm-manager-3/,,
-Head Mechanic,Full Time,,,Lilongwe,,2026-12-31,,"VACANCY – HEAD MECHANIC
-Organisation:
-R.O.D.H
-Location:
-Lilongwe
-OVERVIEW
-R.O.D.H is inviting applications from suitably qualified and experienced candidates to fill the position of Head Mechanic.
-R.O.D.H operates both locally and internationally.
-KEY REQUIREMENTS
-Must have extensive knowledge and experience working with various types of Scania trucks.
-Must have a proven track record in vehicle mechanics.
-DUTIES AND RESPONSIBILITIES
-Repair truck breakdowns.
-Carry out routine servicing and maintenance of trucks.
-Respond to emergencies and be available to work outside normal working hours when required.
-Monitor and supervise the condition and lifespan of trucks.
-Conduct pre-trip and post-trip truck inspections.
-Supervise and guide junior mechanics.
-Perform any other duties as assigned.
-QUALIFICATIONS
-– Certificate or Diploma in Mechanics from a recognised institution.
-NB:
-Candidates with practical (bush) mechanic experience will be required to demonstrate their skills as part of the selection process.
-HOW TO APPLY
-Interested candidates should send their CVs via WhatsApp to:
-0996825464
-Only shortlisted candidates will be contacted.
-CLOSING DATE
-15 January 2027",https://jobsearchmalawi.com/job/head-mechanic/,,R.O.D.H,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/head-mechanic/,,
-Agronomist/Extension Officer,Full Time,,,Malawi,,2026-12-31,,"VACANCY – AGRONOMIST / EXTENSION OFFICER
-Organisation:
-Farm Rite Products Company Limited
-Location:
-Field-based with Frequent Travel
-Reports to:
-QA & Technical Manager / Operations Manager
-ABOUT THE COMPANY
-Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.
-The company is inviting applications from qualified, motivated and results-oriented candidates to fill the position of Agronomist / Extension Officer.
-KEY DUTIES AND RESPONSIBILITIES
-Provide technical advice to farmers on legume production and organic fertiliser use.
-Design and manage on-farm trials and demonstration plots.
-Conduct farmer training, field days and extension visits.
-Collect field data, feedback and success stories for marketing and research and development.
-Support product positioning and the development of technical marketing materials.
-Monitor crop performance and emerging agronomic issues.
-REQUIRED QUALIFICATIONS AND EXPERIENCE
-Diploma in Agronomy, Crop Science or Agricultural Extension.
-Practical extension or field trial experience will be an added advantage.
-Good communication skills, particularly when working with smallholder farmers.
-Motorcycle riding ability and willingness to travel frequently will be an added advantage.
-HOW TO APPLY
-Interested candidates should submit the following documents:
-Detailed Curriculum Vitae (CV).
-Copies of relevant academic and professional certificates.
-Cover letter clearly indicating the position applied for.
-Applications should be sent to:
-Email:
-admin@farmriteproductsltd.com
-Email Subject:
-AGRONOMIST / EXTENSION OFFICER
-CLOSING DATE
-15 January 2027
-Only shortlisted candidates will be contacted.
-Farm Rite Products Company Limited is an equal opportunity employer.",admin@farmriteproductsltd.com,,Farm Rite Products Company Limited,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,"Farm Rite Products Company Limited is a dynamic agribusiness company engaged in organic fertilizer production, legume seed processing and commercial farming.",https://jobsearchmalawi.com/job/agronomist-extension-officer/,,
-Sanding Supervisor,Full Time,,,Mzimba,,35 seconds ago,,"VACANCY – SANDING SUPERVISOR
-Organisation:
-Raiply Malawi Limited – MDF Factory
-QUALIFICATIONS
-A minimum of a Degree or Diploma in Mechanical Engineering.
-Knowledge and experience in industrial machinery operation and maintenance, preferably in the wood-based panel or MDF industry, will be an added advantage.
-JOB DESCRIPTION AND RESPONSIBILITIES
-Ensure the smooth running of sanding mechanical engineering services, factory manufacturing plant and machinery.
-Ability to supervise operators and coordinate shift activities.
-Willingness to work in a shift-based production environment.
-Good leadership, communication and problem-solving skills.
-HOW TO APPLY
-Qualified and interested candidates should submit the following documents:
-Application letter.
-Detailed Curriculum Vitae (CV).
-Supporting qualification documents.
-Names of three traceable referees.
-Applications should be addressed to:
-The Human Resources Manager
-Raiply Malawi Limited
-Private Bag 1
-Chikangawa
-Mzimba
-CLOSING DATE
-15 January 2027
-Only shortlisted applicants will be acknowledged and invited for interviews.
-Applications received by Raiply Malawi Limited after the closing date will not be considered.",https://jobsearchmalawi.com/job/sanding-supervisor/,,Raiply Malawi Limited – MDF Factory,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/sanding-supervisor/,,
-Multiple Positions,Full Time,,,Lilongwe,,23 seconds ago,,"VACANCY ANNOUNCEMENT – BRIDGEVIEW HOTEL & CONFERENCE CENTRE
-Location:
-Lilongwe
-AVAILABLE POSITIONS
-Pastry Chef (2 Positions)
-Chefs (3 Positions)
-Housekeeping Supervisor
-Reservation Clerk
-Content Creator
-OVERVIEW
-Bridgeview Hotel & Conference Centre invites applications from well-qualified candidates to fill the above-mentioned positions.
-QUALIFICATIONS AND REQUIREMENTS
-Proven work experience in the hospitality industry. (Ensure referees are available at other hotels/institutions.)
-Must be a holder of a recognised Degree or Diploma.
-Must have worked in the hospitality industry for a minimum of 5 years.
-Should be a self-starter with excellent customer service skills.
-Must be able to demonstrate problem-solving, multitasking and presentation skills.
-Must be willing to work odd hours.
-HOW TO APPLY
-Interested applicants are invited to submit the following documents:
-Cover letter.
-Curriculum Vitae (CV).
-Names and contact details of three traceable former employment referees.
-Applications should be addressed to:
-The General Manager
-Bridgeview Hotel & Conference Centre
-P.O. Box 1281
-Lilongwe
-Email:
-info@bridgeviewhotelmw.com
-CLOSING DATE
-15 January 2027
-Only shortlisted applicants will be communicated with and called for interviews.",info@bridgeviewhotelmw.com,,Bridgeview Hotel & Conference Centre,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/multiple-positions-27/,,
-Driver/Logistics Assistant,Full Time,,,Mzuzu,,2026-12-31,,"VACANCY – DRIVER/LOGISTICS ASSISTANT
-Organisation:
-Floresta
-Location:
-Mzuzu
-ABOUT FLORESTA
-Floresta is a Christian organisation and a member of the Plant With Purpose Global Partnership. It works in key watersheds of the Viphya Plateau in northern Malawi, an area affected by steep terrain, deforestation and poverty.
-Its mission is to restore relationships between people and the planet, among people, and between people and the Creator. Floresta believes in the inherent value, equality and agency of all people, and works with them as partners, not projects.
-It seeks individuals who pledge to God to serve communities with respect and build partnerships that restore the environment and improve economic stability (Ecclesiastes 4:9; Isaiah 40:31; Philippians 2:4).
-JOB PURPOSE
-To provide safe and reliable transport, run official errands, and manage organisational vehicles and fuel.
-KEY DUTIES AND RESPONSIBILITIES
-Drive vehicles safely, following traffic regulations and the vehicle use policy.
-Undertake official errands and transport assignments.
-Inspect vehicles routinely to identify faults and worn or damaged parts.
-Keep vehicles clean, serviced and in good working condition.
-Coordinate servicing and maintenance, and keep accurate repair records.
-Monitor fuel levels and ensure adequate supply.
-Issue fuel and maintain supporting documents, including requisition forms.
-Ensure compliance with vehicle and fuel authorisation procedures.
-Verify that vehicle request forms are approved before each official journey.
-Maintain logbooks, fuel records and cleaning checklists.
-Prepare weekly, monthly and annual fuel and vehicle use reports, and maintenance plans.
-Conduct test drives and performance checks, and recommend repairs or disposal.
-Promptly report defects and operational concerns to the supervisor.
-Ensure all vehicles are roadworthy, safe and fit for purpose.
-Observe health and safety requirements and use Personal Protective Equipment.
-Perform any other duties reasonably assigned.
-MINIMUM QUALIFICATIONS AND EXPERIENCE
-Malawi School Certificate of Education (MSCE).
-Valid Class C1 driving licence.
-Valid Defensive Driving Certificate.
-At least three years of relevant work experience.
-ADDED ADVANTAGES
-Grade 3 Motor Vehicle Mechanic Certificate.
-Diploma in Logistics or a related field.
-REQUIRED SKILLS AND COMPETENCIES
-Excellent driving skills and knowledge of road safety.
-Basic vehicle maintenance and troubleshooting.
-Knowledge of vehicle and fuel management procedures.
-Strong record-keeping, reporting and administrative skills.
-Honesty, integrity and accountability.
-Good communication and interpersonal skills.
-Ability to work independently, professionally and with sound judgement.
-Good time management with minimal supervision.
-HOW TO APPLY
-Email your application, updated CV, copies of academic and professional certificates, and a copy of your driving licence to:
-hr@florestamw.org
-Clearly state the position applied for in your application.
-APPLICATION DEADLINE
-4 January 2027
-Only shortlisted candidates will be contacted.",hr@florestamw.org,,Floresta,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,"Floresta is a Christian organisation and a member of the Plant With Purpose Global Partnership. It works in key watersheds of the Viphya Plateau in northern Malawi, an area affected by steep terrain, deforestation and poverty.",https://jobsearchmalawi.com/job/driver-logistics-assistant/,,
-Field Officers,Full Time,,,Malawi,,2026-12-31,,"ADRA MALAWI – FIELD OFFICERS
-ABOUT ADRA MALAWI
-The Adventist Development and Relief Agency (ADRA) Malawi is a humanitarian organization committed to improving the well-being of communities through sustainable development and relief interventions. ADRA Malawi is part of the global ADRA network, the humanitarian arm of the Seventh-day Adventist Church, operating in 134 countries worldwide. ADRA delivers justice, compassion, and love through community-driven development and emergency relief initiatives.
-FIELD OFFICERS
-ADRA Malawi, with funding from World Vision Malawi, invites applications from suitably qualified and experienced individuals for three Field Officer positions under the four-year Hope for the Children Project, implemented through the Maziko IPF.
-PROJECT BACKGROUND
-The Hope for the Children Project will be implemented in six districts of Malawi’s Central Region: Ntchisi, Kasungu, Salima, Dowa, Mchinji and Dedza.
-The project seeks to improve the well-being of vulnerable households and children through strengthened livelihoods, household economic resilience, and improved health and nutrition. It will support households and communities to expand economic opportunities, strengthen food security and improve access to essential health and nutrition services, contributing to reduced morbidity and mortality associated with infectious diseases and malnutrition.
-Duty stations (one cluster each):
-Dedza & Salima
-Kasungu & Mchinji
-Ntchisi & Dowa
-1-year contract, renewable; 4-year project
-KEY RESPONSIBILITIES
-Livelihoods
-Implement livelihoods activities in two districts.
-Support savings groups and income generation.
-Promote sustainable agriculture and food security.
-Build community capacity and work with stakeholders.
-Monitor, report and uphold safeguarding.
-Health
-Implement health and nutrition activities in two districts.
-Promote disease prevention, hygiene and child health.
-Build caregiver capacity and support referrals.
-Work with district health offices and facilities.
-Monitor, report and uphold safeguarding.
-REQUIREMENTS
-Field Officer – Livelihoods (2)
-A Bachelor’s Degree in Agriculture, Agribusiness, Development Studies, Rural Development, Community Development or a related field from a recognised institution.
-A minimum of three (3) years of relevant experience implementing community-based livelihoods or economic-empowerment programmes, preferably within the NGO sector.
-Demonstrated experience in household economic strengthening, food security, savings groups or sustainable livelihoods interventions.
-Experience in community mobilisation, capacity-building and working with vulnerable households.
-Knowledge of participatory development approaches and community-based project implementation.
-Experience in project monitoring, data collection and report writing.
-Good communication, interpersonal and organisational skills.
-Proficiency in Microsoft Office applications.
-Willingness and ability to work in rural communities and travel frequently within the assigned cluster.
-Field Officer – Health (1)
-A Bachelor’s Degree in Public Health, Community Health, Environmental Health, Nutrition or a related health discipline from a recognised institution.
-A minimum of three (3) years of relevant experience implementing community-based health and nutrition programmes, preferably within the NGO sector.
-Demonstrated experience in maternal and child health, disease prevention, nutrition or community health interventions.
-Knowledge of community-based health systems, health promotion and disease-prevention approaches.
-Experience working with district health offices, health facilities, community health workers and community structures.
-Experience in community mobilisation, health education, monitoring, data collection and report writing.
-Good communication, interpersonal and organisational skills.
-Proficiency in Microsoft Office applications.
-Willingness and ability to work in rural communities and travel frequently within the assigned cluster.
-HOW TO APPLY
-Send your cover letter, CV and copies of qualifications to:
-recruitment@adra.org.mw
-Please indicate the position you are applying for in the email subject line, using the relevant format below:
-Field Officer – Livelihoods – Hope for the Children Project
-Field Officer – Health – Hope for the Children Project
-CLOSING DATE
-08 January 2027
-Only shortlisted candidates will be contacted.
-ADRA Malawi is an equal opportunity employer, committed to child protection and safeguarding.",recruitment@adra.org.mw,,Adventist Development and Relief Agency (ADRA),https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,Adventist Development and Relief Agency (ADRA),https://jobsearchmalawi.com/job/field-officers/,,
-Multiple Positions,Full Time,,,Blantyre,,2026-12-31,,"TECHPLUS SOLUTIONS – WE ARE HIRING
-TechPlus Solutions, a Blantyre-based ICT and technical solutions company, is growing its team. We are looking for skilled, reliable people for the three positions below.
-1. Electrical and Power Backup Technician
+MBBS or an equivalent recognized basic medical qualification.
+Recognized postgraduate qualification in Ophthalmology, the equivalent of a Master of Medicine in Ophthalmology (MMed Ophth)
+Documented training and demonstrated competence in phacoemulsification cataract surgery.
+Professional registration and up-to-date practice licenses with relevant regulatory authorities as indicated, or eligibility to obtain these before appointment.
+Experience in general ophthalmic consultations, basic eye examination and surgical skills, especially in cataract and glaucoma management, and other common eye conditions.
+Subspecialty in or experience in glaucoma management is an added advantage.
+Minimum of 5 years working experience in a similar position.
+3. ANAESTHESIOLOGIST
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology
 
-Responsibilities
+Key Responsibilities
 
-Install and maintain building wiring, distribution boards and earthing.
-Install and service inverters, solar systems, batteries and UPS units.
-Test, commission and hand over completed works.
+Conduct pre-operative anaesthetic assessments and develop appropriate anaesthetic plans.
+Administer and monitor anaesthesia during surgical procedures in accordance with approved standard operating procedures.
+Provide perioperative pain management and post-operative monitoring.
+Identify and manage anaesthetic complications and emergencies.
+Ensure anaesthetic equipment and supplies are safe and ready for use.
+Maintain accurate anaesthetic records and comply with clinical safety protocols.
+Minimum
 
-Requirements
+Qualifications and Experience
 
-Diploma or certificate in electrical engineering (TEVET trade test or equivalent).
-At least 2 years of practical experience.
-Knowledge of electrical safety standards.
-2. ICT and Security Systems Technician
+MBBS or an equivalent recognized basic medical qualification.
+Recognized postgraduate specialist qualification in Anaesthesia.
+Professional registration and up-to-date practice licences in Malawi, or eligibility to obtain these before appointment.
+Relevant experience in general and regional anaesthesia, sedation, perioperative assessment and patient monitoring.
+Demonstrated ability to manage anaesthetic emergencies and complications.
+Experience in ophthalmic anaesthesia will be an added advantage.
+Minimum of 5 years working experience in a similar position.
+4. OPTOMETRIST
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology
 
-Responsibilities
+Key Responsibilities
 
-Carry out structured cabling, fibre termination and Wi-Fi installation.
-Install and configure IP and analogue CCTV systems.
-Install and set up biometric and access control systems (fingerprint, face recognition, card readers, door controllers).
-Test, commission and hand over completed works.
+Oversee the optometry practice, stock inventory, sales and records.
+Conduct comprehensive eye examinations and visual assessments.
+Perform refraction and prescribe appropriate optical correction within professional scope.
+Screen for ocular conditions and refer patients to ophthalmologists where necessary.
+Educate patients on eye health, vision care and preventive measures.
+Maintain accurate patient records and arrange follow-up appointments.
+Minimum
 
-Requirements
+Qualifications and Experience
 
-Diploma or certificate in electronics, ICT or a related field.
-At least 2 years of practical experience in networking, CCTV or access control.
-Ability to configure devices and troubleshoot faults.
-For Both Technician Positions
-Ability to read basic drawings and work to specification.
-Commitment to safety, neatness and meeting deadlines.
-Willingness to travel to project sites across Malawi.
-A valid driving licence is an added advantage.
-3. Administrative Assistant
+Bachelor’s Degree in Optometry or an equivalent recognized qualification.
+Professional registration and up-to-date practice license where applicable.
+Practical experience in refraction, comprehensive eye examinations and visual assessment.
+Knowledge of common ocular conditions and appropriate referral procedures.
+Minimum of 5 years working experience in a similar position.
+5. OPTOMETRY TECHNICIAN
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Optometrist
 
-Responsibilities
+Key Responsibilities
 
-Run the day-to-day office administration.
-Welcome clients and visitors, and answer calls and enquiries.
-Handle petty cash, keep records and prepare payment vouchers.
-Keep staff files, attendance records and leave records.
-Prepare letters, quotations and other documents, and keep the filing up to date.
-Follow up on utility bills, rentals and supplier paperwork.
-Support the Managing Director and the management team.
+Prepare patients and equipment for ophthalmic and optometric examinations.
+Conduct preliminary tests, including visual acuity assessments, within the scope of training.
+Operate, clean and perform routine checks on diagnostic equipment.
+Manage the optometry workshop
+Record test results accurately and communicate them to the relevant clinical professionals.
+Maintain examination rooms, equipment logs and relevant supplies.
+Keep track of stocks of lenses and frames and other optical devices being used in the optical workshop.
+Minimum
 
-Requirements
+Qualifications and Experience
 
-Diploma or certificate in Business Administration, Secretarial Studies, Accounting or a related field.
-At least 2 years’ experience in an office or administration role.
-Good computer skills (Word, Excel, email).
-Good communication in English and Chichewa.
-Honest, discreet and able to handle confidential information.
-Basic bookkeeping knowledge and petty cash experience are an added advantage.
-HOW TO APPLY
-Send your CV, copies of certificates and contact details of two job-related referees (for example, former employers or supervisors) to:
-recruitment@techplussolutions.mw
-Use the position title in the email subject line.
-DEADLINE
-7 January 2027
-Only shortlisted candidates will be contacted.",recruitment@techplussolutions.mw,,TechPlus Solutions,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/multiple-positions-28/,,
-Multiple Positions,Full Time,,,Malawi,,37 seconds ago,,"WE ARE HIRING – PASSION PROJECTS
-AVAILABLE POSITIONS
-Finance Officer
-Monitoring and Evaluation Officer
-Multimedia Documentation Officers
-REQUIREMENTS
-Diploma or Degree related to the positions above.
-Strong computer, data analysis and report writing skills, with high integrity and attention to details.
-HOW TO APPLY
-Send your CV and
+Diploma or Certificate in Optometry, Ophthalmic Technology or a related recognized field.
+Practical experience in operating optometric and ophthalmic diagnostic equipment.
+Experience in making and fixing spectacles
+Relevant professional registration and certification.
+Good communication, organizational and patient-handling skills.
+Minimum of 3 years working experience in a similar position.
+6. OPHTHALMIC CLINICAL OFFICER (OCO)
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the General Ophthalmology Surgeon.
 
-Qualifications
+Key Responsibilities
 
-to:
-passionprojectsmw@gmail.com
-APPLICATION DEADLINE
-6 January 2027
-CONTACT NUMBERS
-+265 899 924 932
-+265 997 286 207",passionprojectsmw@gmail.com,,Passion Projects,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/multiple-positions-29/,,
-Marketing and Sales Officer,Full Time,,,Lilongwe,,58 seconds ago,,"VACANCY
-MARKETING AND SALES OFFICER
-Vero360 Limited
-Location:
-Lilongwe
-ABOUT THE ROLE
-We are looking for a creative, charismatic and results-driven individual to become one of the faces and voices of our brand. The ideal candidate should confidently create content, present on camera, engage audiences and turn customer interest into sales.
-KEY RESPONSIBILITIES
-Take a leading role in promotional videos, advertisements and product demonstrations.
-Develop engaging content, video scripts and creative marketing campaigns.
-Manage social media platforms, including content creation, scheduling and publishing using Buffer and Meta Business Suite.
-Respond to comments, direct messages and customer enquiries professionally.
-Monitor social media performance, trends and audience engagement.
-Engage with potential customers, merchants and business partners.
-Represent Vero360 at promotional events and marketing activations.
-Generate sales leads, conduct follow-ups and drive customer acquisition.
-REQUIREMENTS
-Diploma or degree in Marketing, Business Administration or a related field.
-Exceptional camera confidence, charisma and an engaging personality.
-Familiarity with Buffer, Meta Business Suite or similar tools.
-Familiarity with video editing and content creation tools.
-Self-motivated, proactive and results-oriented.
-HOW TO APPLY
-Complete the application form using the link below:
-https://forms.gle/gpP4vJz4xUfstDSM8
-CLOSING DATE
-02 JANUARY 2027
-Only shortlisted candidates will be contacted.",https://docs.google.com/forms/d/e/1FAIpQLScnC1EMW6vZTzxliFWzI7FI5p_LGnUQOQP0R1dpZvQ5v6EZXA/viewform,,Vero360 Limited,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,https://docs.google.com,,"We are looking for a creative, charismatic and results-driven individual to become one of the faces and voices of our brand. The ideal candidate should confidently create content, present on camera, engage audiences and turn customer interest into sales.",https://jobsearchmalawi.com/job/marketing-and-sales-officer-2/,,
-Human Resources Officer,Full Time,,,Blantyre,,51 seconds ago,,"VACANCY – HUMAN RESOURCES OFFICER
-Organisation:
-University of Blantyre Synod (UBS)
-Location:
-Blantyre
-JOB DESCRIPTION
-The University of Blantyre Synod (UBS) invites applications from suitably qualified and motivated candidates to fill the position of Human Resources Officer.
-QUALIFICATIONS AND REQUIREMENTS
-Bachelor’s degree in Human Resource Management, Business Administration, Public Administration or an equivalent qualification.
-Membership with the Institute of People Management Malawi (IPMM) is an added advantage.
-Strong working knowledge of Malawi’s Employment Act and Labour Relations Act.
-2–5 years of hands-on experience in recruitment, employee relations, payroll administration or performance management.
-KEY RESPONSIBILITIES
-Coordinate staff recruitment, including job adverts, shortlisting, interviews, employment contracts and staff induction.
-Handle staff grievances, disciplinary proceedings and welfare initiatives.
-Administer staff performance appraisals and ensure timely reviews.
-Conduct training needs assessments and coordinate professional development programmes.
-Maintain confidential personnel records, manage leave tracking and provide payroll inputs to Finance.
-Ensure compliance with HR policies, labour laws and regulatory requirements.
+Obtain patient histories and conduct preliminary ophthalmic examinations.
+Assess and manage common eye conditions within the approved scope of practice.
+Identify urgent or complex cases and refer them to the appropriate specialist.
+Assist ophthalmologists during consultations and clinical procedures.
+Educate patients on eye health, treatment plans and follow-up requirements.
+Maintain accurate clinical records.
+Minimum
+
+Qualifications and Experience
+
+Diploma or Bachelor’s Degree in Clinical Medicine or an equivalent recognized qualification.
+Additional recognized training in Ophthalmology or Ophthalmic Clinical Practice.
+Professional registration and practice license in Malawi.
+Practical experience in assessing and managing common ophthalmic conditions.
+Practical experience in administering ophthalmic local anaesthesia
+Good clinical judgement, communication and patient-care skills.
+Qualification and experience in cataract surgery an advantage.
+Minimum of 3 years working experience in a similar position.
+7. MATRON
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology.
+
+Key Responsibilities
+
+Provide overall leadership, supervision and coordination of ophthalmic nursing and patient support services at the IBCC Retina Centre.
+Ensure that patients receive safe, compassionate and professional nursing care appropriate to their individual needs.
+Coordinate nursing support for patients undergoing cancer treatment, retinal surgery and other specialised medical procedures.
+Develop, implement and monitor nursing care procedures, patient safety protocols and infection prevention standards.
+Supervise Nurses and Patient Attendants, ensuring appropriate delegation of duties and professional accountability.
+Coordinate with the medical teams at the International Blantyre Cancer Centre and IBCC Retina Centre regarding patients’ care requirements at the Accommodation Centre.
+Oversee nursing assessments, care planning, monitoring and appropriate escalation of clinical concerns.
+Ensure accurate, timely and confidential maintenance of nursing records and patient care documentation.
+Manage nursing duty rosters, staff deployment and nursing-related resources.
+Promote professional ethics, patient dignity, confidentiality and continuous improvement in nursing care.
+Participate in clinical audits, quality assurance activities and patient safety initiatives.
+Ensure that patients requiring urgent medical attention are promptly referred or transferred to the appropriate clinical facility in accordance with established protocols.
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Nursing or an equivalent recognised professional nursing qualification.
+Valid registration and current practising licence with the Nurses and Midwives Council of Malawi.
+Minimum of 5 years’ relevant nursing experience, including at least 2 years in a supervisory or nursing leadership position.
+Demonstrable experience in patient care coordination, nursing supervision and clinical quality assurance.
+Experience in oncology nursing, perioperative care, post-operative nursing or patient recovery support will be an added advantage.
+Strong leadership, clinical judgement, communication and organisational skills.
+Sound knowledge of infection prevention and control, patient safety and professional nursing standards.
+Ability to coordinate nursing services within a multidisciplinary healthcare environment.
+8. OPHTHALMIC NURSE
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Matron.
+
+Key Responsibilities
+
+Provide safe, compassionate and patient-centred nursing care.
+Prepare patients for consultations, investigations and surgical procedures.
+Assist ophthalmologists and theatre teams within professional competence.
+Provide pre-operative and post-operative nursing care and monitor patients’ conditions.
+Administer prescribed treatment within the scope of practice.
+Educate patients on medication, eye care and post-operative instructions.
+Maintain accurate nursing records and observe infection prevention protocols.
+Promote infection prevention and asepsis
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Nursing or an equivalent recognized qualification.
+Current nursing registration and practice license in Malawi.
+Relevant post-qualification nursing experience.
+Qualification and experience in ophthalmic nursing theatre, and perioperative care.
+Minimum of 3 years working experience in a similar position.
+9. THEATRE ASSISTANT
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Ophthalmic Nurse.
+
+Key Responsibilities
+
+Prepare operating theatres, equipment and supplies before procedures.
+Assist with cleaning, disinfection and sterilization of theatre equipment following appropriate training and protocols.
+Assist operating surgeon with procedures, within scope of acquired skills.
+Support patient movement and positioning as directed by qualified healthcare professionals.
+Replenish theatre supplies and provide general non-clinical theatre support.
+Maintain cleanliness, order and safety within theatre areas.
+Report equipment faults and shortages to the relevant supervisor.
+Minimum of 3 years working experience in a similar position.
+Minimum
+
+Qualifications and Experience
+
+Malawi School Certificate of Education (MSCE) or equivalent.
+Certificate in Theatre Assistance, Healthcare Assistance, Sterilization/Decontamination or a related field preferred.
+Previous experience in a hospital theatre, sterile services or healthcare environment will be preferred.
+Basic knowledge of theatre hygiene, infection prevention and safe equipment handling
+10. MEDICAL SECRETARY
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology.
+
+Key Responsibilities
+
+Manage appointments, patient enquiries and clinicians’ schedules.
+Prepare, type and format correspondence, reports and other documents as authorized.
+Maintain organized filing systems and safeguard confidential patient information.
+Receive and direct patients and visitors professionally.
+Assist with retrieving patient records and coordinating administrative processes.
+Provide general secretarial and administrative support to the Centre.
+Minimum
+
+Qualifications and Experience
+
+MSCE or equivalent.
+Recognized Certificate or Diploma in Secretarial Studies, Medical Secretarial Studies, Office Administration or a related field.
+Good computer skills, including proficiency in Microsoft Office applications.
+Previous secretarial or administrative experience; experience in a healthcare setting will be an added advantage.
+Excellent communication, organizational and customer-service skills.
+Minimum of 3 years working experience in a similar position.
+11. SALES ASSISTANT
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Optometrist.
+
+Key Responsibilities
+
+Attend to customers and provide accurate information about products and services.
+Promote and sell approved products, including optical products where applicable.
+Process sales transactions, payments and receipts accurately.
+Monitor stock levels, maintain product displays and report discrepancies.
+Maintain appropriate customer and sales records.
+Provide after-sales support and promote positive customer relationships.
+Minimum
+
+Qualifications and Experience
+
+MSCE or equivalent.
+Diploma in Sales, Marketing, Business Administration or Customer Service will be an added advantage.
+Previous experience in sales, retail or customer service will be preferred.
+Good communication, numeracy and interpersonal skills.
+Basic computer skills and ability to maintain accurate sales records.
+Minimum of 3 years working experience in a similar position.
+12. RESIDENCE MANAGER
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Chief Executive Officer of IBCC Medical Centre.
+
+Key Responsibilities
+
+Oversee the day-to-day operations of the IBCC Accommodation Centre,
+ensuring high standards of accommodation, hospitality and customer service.
+Manage reception, housekeeping, catering and other hospitality support services.
+Ensure that patients and other authorised guests receive professional, courteous and personalised services throughout their stay.
+Coordinate with the Matron and nursing team to ensure that accommodation services appropriately support patients’ treatment and recovery needs.
+Develop and implement operational procedures, service standards and quality assurance measures.
+Manage staff performance, duty rosters, departmental budgets and operational resources.
+Ensure compliance with applicable health, safety, hygiene and infection prevention standards.
+Handle guest feedback and complaints promptly and professionally.
+Prepare operational reports and recommend improvements to service delivery, efficiency and customer satisfaction.
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Hospitality Management, Hotel Management, Business Administration or a related field.
+A postgraduate qualification in Hospitality Management or Business Administration will be an added advantage.
+Minimum of 5 years’ relevant experience in hospitality or accommodation management, including at least 2 years in a supervisory or managerial position.
+Demonstrable experience in managing accommodation facilities, guest services, housekeeping and catering operations.
+Strong leadership, communication, organisational and problem-solving skills.
+Experience in managing healthcare-related accommodation or premium hospitality facilities will be an added advantage.
+Proficiency in computer applications and accommodation management systems.
+13. RECEPTIONIST
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Residence Manager.
+
+Key Responsibilities
+
+Welcome patients, visitors and other authorised guests professionally and courteously.
+Manage accommodation reservations, check-ins, check-outs and room allocations.
+Maintain accurate guest records, booking information and accommodation registers.
+Respond promptly to enquiries, telephone calls and requests for information.
+Coordinate with housekeeping and nursing personnel to facilitate smooth admissions, room readiness and guest departures.
+Provide accurate information regarding accommodation services, facilities and applicable procedures.
+Handle guest concerns and refer matters requiring management or clinical attention to the appropriate personnel.
+Maintain confidentiality and ensure the secure handling of patient and guest information.
+Support billing, payment processing and other front-office administrative functions.
+Minimum
+
+Qualifications and Experience
+
+Diploma in Hospitality Management, Front Office Operations, Business Administration or a related field.
+Minimum of 2 years’ relevant experience in a hotel, healthcare facility, serviced residence or similar customer-facing environment.
+Excellent interpersonal, communication and customer service skills.
+Proficiency in Microsoft Office applications and computerised booking or reservation systems.
+Ability to maintain confidentiality and handle sensitive patient and guest information professionally.
+Excellent organisational skills, attention to detail and the ability to work under pressure.
+A professional appearance, positive attitude and willingness to work flexible shifts.
+14. HOUSEKEEPING SUPERVISOR
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Residence Manager.
+
+Key Responsibilities
+
+Supervise daily housekeeping operations to maintain high standards of cleanliness, hygiene and comfort throughout the Centre.
+Allocate duties and prepare work schedules for housekeeping personnel.
+Inspect guest rooms, bathrooms, corridors and common areas to ensure compliance with established cleanliness standards.
+Coordinate room preparation, cleaning and linen replacement in accordance with occupancy schedules.
+Ensure adherence to infection prevention and control procedures, particularly in areas occupied by patients undergoing medical treatment.
+Monitor housekeeping supplies, cleaning equipment, linen and other departmental inventory.
+Train, guide and supervise housekeeping staff to maintain consistent service standards.
+Report maintenance defects, safety hazards and equipment malfunctions promptly.
+Coordinate with reception and nursing personnel to ensure cleaning activities do not unnecessarily disrupt patients’ comfort, privacy or care.
+Minimum
+
+Qualifications and Experience
+
+Diploma or Certificate in Hospitality Management, Housekeeping Operations or a related field.
+Minimum of 3 years’ relevant housekeeping experience, including at least 1 year in a supervisory capacity.
+Experience in a hotel, healthcare facility or high-standard accommodation establishment.
+Good knowledge of housekeeping procedures, sanitation, hygiene and infection prevention practices.
+Strong supervisory, organisational and communication skills.
+Ability to manage housekeeping schedules, cleaning supplies and departmental resources.
+Knowledge of safe handling and storage of cleaning chemicals and equipment.
+15. HOUSEKEEPERS
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Housekeeping Supervisor.
+
+Key Responsibilities
+
+Clean and maintain guest rooms, bathrooms, corridors and other assigned areas to established standards.
+Change bed linen, replenish toiletries and ensure rooms are properly prepared for occupancy.
+Maintain high standards of hygiene, cleanliness and presentation throughout the facility.
+Follow established infection prevention and control procedures when cleaning patient accommodation areas.
+Handle cleaning equipment, chemicals and supplies safely and responsibly.
+Report damaged furniture, faulty equipment and maintenance requirements to the Housekeeping Supervisor.
+Respect patients’ privacy, dignity and confidentiality while performing assigned duties.
+Assist with laundry, linen handling and other housekeeping-related activities as required.
+Respond courteously to reasonable guest requests within the scope of assigned responsibilities.
+Minimum
+
+Qualifications and Experience
+
+Malawi School Certificate of Education (MSCE) or an equivalent recognised qualification.
+Certificate in Housekeeping, Hospitality Operations or a related field will be an added advantage.
+Minimum of 3 year’s relevant experience in housekeeping, preferably within a hotel, healthcare facility or serviced accommodation establishment.
+Basic knowledge of cleaning procedures, hygiene standards and safe handling of cleaning materials.
+Good interpersonal skills, attention to detail and a strong commitment to cleanliness.
+Ability to follow instructions and work effectively within a team.
+Willingness to work flexible shifts, including weekends and public holidays.
+16. PATIENT ATTENDANT
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Nurse.
+
+Key Responsibilities
+
+Assist patients with daily living activities, including personal hygiene, dressing, mobility and other non-clinical care needs.
+Support patients with meals, hydration and general comfort in accordance with nursing instructions.
+Assist patients with safe movement within the accommodation facility, including wheelchair support where appropriate.
+Maintain a clean, comfortable and safe environment for patients.
+Observe patients’ general well-being and promptly report concerns or changes in their condition to the nursing team.
+Assist nursing personnel with appropriate non-clinical patient support activities.
+Respect patients’ dignity, privacy, cultural preferences and confidentiality.
+Provide compassionate assistance to patients undergoing cancer treatment, retinal surgery and other medical procedures.
+Adhere to established infection prevention, patient safety and care procedures.
+Perform duties under the supervision and direction of the Matron or designated Nurse.
+Minimum
+
+Qualifications and Experience
+
+Malawi School Certificate of Education (MSCE) or an equivalent recognised qualification.
+Certificate in Patient Care, Caregiving, Healthcare Assistance or a related field will be an added advantage.
+Minimum of 3 year’s experience in patient support, caregiving, healthcare assistance or a similar role.
+Basic knowledge of patient hygiene, mobility assistance and infection prevention practices.
+Good communication and interpersonal skills, with a compassionate and patient-centred attitude.
+Ability to assist patients with daily living activities while maintaining their dignity, privacy and comfort.
+Willingness to work shifts, including nights, weekends and public holidays.
+17. MEDICAL GUEST COORDINATOR
+This position is available at
+IBCC Accommodation Centre
+in Nyambadwe, Blantyre and reports to the Residence Manager.
+
+Key Responsibilities
+
+Coordinate patient accommodation, arrivals, departures and overall guest experience.
+Arrange airport pickups, drop-offs, ambulance services and patient transportation.
+Liaise with medical teams to coordinate treatment appointments and related logistical arrangements.
+Coordinate patients’ accommodation, dietary, mobility and other support requirements.
+Address guest enquiries and concerns, ensuring exceptional patient-centred service.
+Maintain accurate records and ensure patient confidentiality.
+Minimum
+
+Qualifications and Experience
+
+Diploma or Bachelor’s Degree in Hospitality Management, Healthcare Administration, Business Administration or a related field.
+Minimum of 3 years’ relevant experience in patient coordination, guest relations, healthcare administration or hospitality.
+Experience in healthcare hospitality, patient transportation or travel logistics will be an added advantage.
+Excellent communication, organisational, interpersonal and customer service skills.
+Proficiency in Microsoft Office and relevant booking or scheduling systems.
+18. ONCOLOGY PHARMACIST
+This position is available at
+International Blantyre Cancer Centre (IBCC)
+in Nyambadwe, Blantyre and reports to the Head of Cancer Centre.
+
+Key Responsibilities
+
+Prepare, verify and dispense chemotherapy and other oncology medicines in accordance with approved treatment protocols and professional standards.
+Ensure accurate chemotherapy dose calculations, prescription validation and safe handling of cytotoxic medicines.
+Collaborate with oncologists, oncology nurses and other healthcare professionals to ensure safe and effective medication management.
+Monitor medication-related risks, adverse drug reactions and chemotherapy-related complications.
+Provide pharmaceutical counselling and guidance to patients on medication use, side effects and treatment adherence.
+Manage oncology medicine inventory, including procurement, storage, stock control and regulatory compliance.
+Ensure adherence to aseptic preparation techniques, infection prevention and cytotoxic waste management procedures.
+Maintain accurate pharmaceutical records and participate in clinical audits, quality assurance and patient safety initiatives.
+Minimum
+
+Qualifications and Experience
+
+Bachelor of Pharmacy (BPharm) or an equivalent recognised qualification from an accredited institution.
+Valid professional registration and practising licence with the Pharmacy and Medicines Regulatory Authority (PMRA) of Malawi.
+Minimum of
+3 years’ relevant post-qualification experience
+in pharmacy practice.
+Experience in oncology pharmacy, chemotherapy preparation, cytotoxic drug handling or specialised clinical pharmacy services will be a strong advantage.
+Postgraduate qualification or specialised training in Oncology Pharmacy, Clinical Pharmacy or a related field will be an added advantage.
+Sound knowledge of chemotherapy protocols, aseptic preparation techniques and safe handling of hazardous medicines.
+Strong clinical judgement, attention to detail, communication skills and commitment to patient safety.
+19. PHARMACIST
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Head of Ophthalmology.
+
+Key Responsibilities
+
+Manage pharmaceutical services at the IBCC Retina Centre, ensuring safe and effective medication management.
+Review, validate and dispense prescriptions in accordance with approved clinical protocols and professional standards.
+Provide pharmaceutical guidance on ophthalmic medicines, including eye drops, intraocular medications and other prescribed treatments.
+Collaborate with ophthalmologists, nurses and other healthcare professionals to support patient treatment and recovery.
+Counsel patients on appropriate medication use, potential side effects, storage and treatment adherence.
+Manage pharmaceutical inventory, including procurement, storage, stock control and monitoring of medicine expiry dates.
+Ensure compliance with pharmaceutical regulations, infection prevention standards and medication safety procedures.
+Maintain accurate pharmaceutical records and participate in clinical audits and quality assurance initiatives.
+Minimum
+
+Qualifications and Experience
+
+Bachelor of Pharmacy (BPharm) or an equivalent recognised qualification from an accredited institution.
+Valid professional registration and practising licence with the Pharmacy and Medicines Regulatory Authority (PMRA) of Malawi.
+Minimum of
+3 years’ relevant post-qualification experience
+in pharmacy practice.
+Experience in hospital pharmacy, ophthalmic pharmacy or specialised clinical pharmacy services will be an added advantage.
+Sound knowledge of pharmaceutical care, medication safety, drug interactions and inventory management.
+Strong clinical judgement, attention to detail, communication skills and commitment to patient-centred care.
+20. PHARMACY TECHNICIAN (ASSISTANT)
+This position is available at
+IBCC Retina Centre
+in Nyambadwe, Blantyre and reports to the Pharmacist.
+
+Key Responsibilities
+
+Assist the Pharmacist in the preparation, dispensing and distribution of prescribed medicines under appropriate professional supervision.
+Support the management of ophthalmic medicines and other pharmaceutical supplies used at the IBCC Retina Centre.
+Receive, organise and store medicines in accordance with approved pharmaceutical procedures and storage requirements.
+Monitor stock levels, expiry dates and inventory records to ensure the availability of essential medicines.
+Assist with prescription processing, medicine labelling and maintenance of accurate dispensing records.
+Support patients with general medication-related enquiries and refer clinical questions to the Pharmacist.
+Maintain cleanliness, organisation and appropriate hygiene standards within the pharmacy.
+Ensure compliance with pharmaceutical procedures, patient confidentiality and medication safety requirements.
+Minimum
+
+Qualifications and Experience
+
+Diploma or recognised qualification in Pharmacy Technology, Pharmacy Technician Studies or an equivalent field.
+Relevant professional registration and a valid practising licence with the Pharmacy and Medicines Regulatory Authority (PMRA) of Malawi, as applicable to the professional category.
+Minimum of
+2 years’ relevant experience
+in a hospital, community or institutional pharmacy.
+Experience handling ophthalmic medicines or working in a specialised healthcare facility will be an added advantage.
+Basic knowledge of pharmaceutical dispensing procedures, medicine storage, stock control and inventory management.
+Good communication, organisational, numerical and computer skills.
+High levels of accuracy, integrity, professionalism and commitment to patient safety.
+21. GROUP BUSINESS DEVELOPMENT OFFICER
+This position is available at
+IBCC Medical Group
+in Nyambadwe, Blantyre and reports to the General Manager.
+
+Key Responsibilities
+
+Develop and implement business growth strategies to expand the Group’s market presence, patient referrals and revenue within Malawi and internationally.
+Identify and penetrate regional and international healthcare markets, promoting the Group’s specialised medical services and advanced treatment capabilities.
+Establish and manage strategic partnerships with hospitals, medical practitioners, insurers, corporate organisations and international healthcare stakeholders.
+Lead international patient acquisition initiatives, cross-border referral partnerships and medical travel opportunities.
+Conduct market research, identify business opportunities and develop strategies for sustainable growth.
+Monitor performance targets and report on business growth and revenue performance.
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Marketing, Business Administration, International Business, Healthcare Management or a related field.
+Minimum of 3 years’ relevant experience in business development, marketing, corporate relations or related fields.
+Experience in healthcare marketing, international business development or medical travel will be an added advantage.
+Demonstrable ability to identify business opportunities, develop partnerships and support market expansion.
+Strong communication, negotiation, networking, analytical and organisational skills.
+Willingness to undertake regional and international travel.
+22. GROUP HUMAN RESOURCES BUSINESS PARTNER (HRBP)
+This position is available at
+IBCC Medical Group
+in Nyambadwe, Blantyre and reports to the Senior Manager – Human Resources.
+
+Key Responsibilities
+
+Partner with Centre Heads and departmental managers to implement HR strategies, policies and workforce plans across IBCC Medical Group.
+Provide professional HR advice and support on employee relations, performance management, disciplinary matters and grievance resolution.
+Coordinate workforce planning, staffing requirements, recruitment and talent management initiatives across the Group.
+Support the implementation of performance management systems, employee development and succession planning initiatives.
+Advise management on compliance with Malawi labour laws, employment contracts and Group HR policies.
+Analyse workforce trends, employee turnover, absenteeism and other HR indicators to support management decision-making.
+Support organisational development, employee engagement and change management initiatives.
+Work closely with the Senior Human Resources Manager to strengthen HR service delivery and consistency across all centres.
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Human Resources Management, Industrial Relations, Business Administration or a related field.
+Minimum of
+5 years’ relevant experience
+in human resources management, employee relations or HR business partnering.
+Demonstrable experience in advising management on HR matters, workforce planning and employee relations.
+Sound knowledge of Malawi labour laws, HR policies and contemporary human resources practices.
+Experience working in a hospital, healthcare institution or multi-entity organisation will be an added advantage.
+Strong analytical, advisory, interpersonal, communication and problem-solving skills.
+Proficiency in Microsoft Office applications and Human Resources Information Systems (HRIS).
+High levels of professionalism, integrity, confidentiality and sound judgement.
+23. GROUP HUMAN RESOURCES OFFICER
+This position is available at
+IBCC Medical Group
+in Nyambadwe, Blantyre and reports to the Senior Manager – Human Resources.
+
+Key Responsibilities
+
+Coordinate recruitment administration, onboarding, employee orientation and HR documentation across IBCC Medical Group.
+Maintain accurate employee records, HR databases and personnel files, ensuring confidentiality and data integrity.
+Support payroll processing, employee benefits administration, leave management and attendance monitoring.
+Prepare employment contracts, HR correspondence and other personnel documentation in accordance with approved procedures.
+Coordinate performance appraisal documentation, staff training arrangements and employee development records.
+Maintain HR information systems and prepare consolidated workforce reports and HR statistics.
+Assist in implementing HR policies, employee relations procedures and applicable labour requirements.
+Provide day-to-day HR administrative support to employees and departmental managers across all centres.
+Minimum
+
+Qualifications and Experience
+
+Bachelor’s Degree in Human Resources Management, Business Administration, Industrial Relations or a related field.
+Minimum of
+3 years’ relevant experience
+in human resources administration or general HR operations.
+Practical experience in recruitment administration, payroll support, employee records and HR reporting.
+Sound knowledge of Malawi labour laws, HR policies and standard human resources procedures.
+Experience in a hospital, healthcare institution or multi-entity organisation will be an added advantage.
+Proficiency in Microsoft Office applications, particularly Excel, and Human Resources Information Systems (HRIS).
+Strong organisational, communication, interpersonal and record-management skills.
+High levels of accuracy, professionalism, integrity and confidentiality.
 APPLICATION PROCEDURE
-Interested candidates should submit an application dossier compiled into one continuous document containing:
-Cover letter.
-Detailed Curriculum Vitae (CV).
-Certified copies of academic certificates.
-Names and contact details of three (3) traceable referees.
-The application email subject line must clearly indicate the position being applied for.
-Email:
-hr@ubs-ac.com
-Alternatively, applications can be submitted by post to:
-The Human Resources Officer
-University of Blantyre Synod
-P.O. Box 413
-Blantyre.
-CLOSING DATE
-10 January 2027
-Only shortlisted candidates will be acknowledged.",hr@ubs-ac.com,,University of Blantyre Synod (UBS),https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/human-resources-officer-4/,,
-Finance Intern,Internship,,,Lilongwe,,45 seconds ago,,"VACANCY – FINANCE INTERN
-Organisation:
-Mthunzi Trust
-Location:
-Lilongwe
-JOB OVERVIEW
-Mthunzi Trust is inviting applications from suitably qualified, motivated and detail-oriented individuals to fill the position of Finance Intern.
-The successful candidate will support the organisation’s finance and administrative functions while gaining practical experience in accounting, financial management and organisational financial procedures.
-KEY RESPONSIBILITIES
-Assist in maintaining accurate financial records and documentation.
-Support the preparation of payment vouchers, receipts and invoices.
-Assist in preparing financial reports, budgets and expenditure summaries.
-Support petty cash management and bank reconciliations.
-Monitor expenditure against approved budgets.
-Assist in organising financial documents for audits and accountability purposes.
-Perform other finance-related duties as assigned.
-QUALIFICATIONS AND REQUIREMENTS
-Diploma or Certificate in Accounting, Finance, Business Administration or a related field.
-Basic understanding of accounting principles and financial management.
-Knowledge of accounting software such as QuickBooks will be an added advantage.
-Good communication skills.
-Ability to work effectively as part of a team.
-HOW TO APPLY
-Interested candidates should submit the following documents:
-Application letter.
-Updated Curriculum Vitae (CV).
-Copies of relevant academic certificates and transcripts.
-Copy of National Identity Card.
-Applications should be sent via email to:
-Email:
-mthunzitrust.mw@gmail.com
-Copy to (CC):
-joelchirwa@mthunzitrust.org
-phillemonbanda@mthunzitrust.org
-Email Subject:
-Application for Finance Intern Position
-APPLICATION DEADLINE
-3 January 2027",joelchirwa@mthunzitrust.org,,Mthunzi Trust,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/finance-intern-5/,,
-Printer Technician,Full Time,,,Lilongwe,,49 seconds ago,,"VACANCY – PRINTER TECHNICIAN
-ETAL ENTERPRISES
-Location:
-Lilongwe
-REQUIREMENT
-Minimum of 2 years’ sales experience.
-RESPONSIBILITIES
-Maintain and repair printing machines.
-Troubleshoot technical faults.
-Operate printers and cutting plotters.
-Perform routine machine servicing.
-Ensure quality printing and efficient production.
-HOW TO APPLY
-Send your CV to:
-info@etalenterprisesmw.com
-DEADLINE
-15 January 2027
-Only shortlisted candidates will be contacted.",info@etalenterprisesmw.com,,Etal Enterprises,https://jobsearchmalawi.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-20-2026-04_21_20-PM.png,,,,,,,https://jobsearchmalawi.com/job/printer-technician/,,
-Project Officer – RMNCAH – Bridging the Gap Project,Full Time,,,Lilongwe,,2026-12-31,,"Company Description
+Interested candidates must apply through the designated online recruitment portal and upload
+an application letter specifying the position applied for, an updated CV, relevant academic and professional certificates, proof of professional registration and a valid practising licence (where applicable), and contact details of three professional referees.
+Interested and suitably qualified candidates are required to submit their applications
+exclusively through the online recruitment portal:
+https://forms.gle/B2fyQnuA9nfEH2yP7
+addressed to the
+Senior Manager – Human Resources, IBCC Medical Group
+.
+Closing Date: 15th January 2027.
+Please note that
+shortlisting and interviews may commence before the closing date
+, depending on the suitability of applications received. Early applications are therefore encouraged.",https://forms.gle/B2fyQnuA9nfEH2yP7,,IBCC Medical Group,https://careersmw.com/wp-content/uploads/2026/12/ibcc-medical-group-logo.png,,,,https://forms.gle,,,https://careersmw.com/job/220225/,,
+Project Associate,fixed contract,,,"Mzimba, Malawi",,,2027-01-11,"Company Description
+ABOUT AMREF HEALTH AFRICA
+Amref Health Africa was founded in 1957 and has since grown to become the largest African-based international health development organisation; currently implementing more than 180 programmes, reaching more than 40 million people across 35 African countries; and a staff complement of over 2,000. Headquartered in Nairobi, Kenya, Amref Health Africa has offices in ten countries in Africa – Burkina Faso, Ethiopia, Guinea (Conakry), Kenya, Malawi, Senegal, South Sudan, Tanzania, Uganda and Zambia. An additional eleven advocacy and fundraising offices are located in Europe and North America.
+Amref Health Africa is driven by its vision of
+‘
+Lasting health change in Africa’
+and its mission
+‘
+To catalyse and drive community-led and people-centred health systems while addressing social determinants of health’
+.
+We believe that the power to transform Africa’s health lies within its communities, and therefore strive to ensure that health systems are not only functional but that communities are empowered to hold these systems accountable for the delivery of quality and affordable health care.
+Job Description
+JOB PURPOSE
+This role will support a three-year project, Bridging the Gap: Advancing Access to RMNCAH and SRHR, to be implemented in Mzimba, Salima and Machinga districts from January 2027 to December 2029. The project aims to restore and expand equitable access to high-quality, respectful and people-centred reproductive, maternal, newborn, child and adolescent health (RMNCAH) and sexual and reproductive health and rights (SRHR) services for underserved communities. To achieve this, the project will support monthly integrated outreach clinics at 41 sites, youth-friendly outreach and a mobile clinic van; strengthen respectful maternity care (RMC) and quality improvement (QI) in health facilities; institutionalise community accountability through Community Scorecards; and generate evidence to sustain these gains within government systems.
+The Project Assistant will be based in the district and will work closely with the District Health Management Team, health facility in-charges and community structures to ensure day-to-day delivery of project activities. The Project Assistant, reporting to the Project Officer, will be accountable for the following functions:
+PRIMARY RESPONSIBILITIES
+Support the District Health Office to plan and implement monthly integrated outreach clinics and youth-friendly outreach clinics at project sites
+Coordinate community mobilisation ahead of outreach clinics with the Health Promotion Unit, HSAs, volunteers and community leaders
+Support district mentors and facility teams in the roll-out of respectful maternity care, including follow-up of trained health workers
+Support facility QI teams to hold regular meetings, track QI projects and document results
+Support Community Scorecard sessions, interface meetings and the follow-up of joint action plans with Health Centre Advisory Committees and facility in-charges
+Support supportive supervision, mentorship, death audits and quality of care assessments in the district
+Collect, verify and submit monthly project data and support data quality assessments
+Organise logistics for district activities, including venues, participants, allowances and timely reconciliation of advances
+Document activity reports, success stories and lessons learnt from the district
+Maintain good relationships with the District Health Office, health facilities, community structures and partners in the district
+
+Qualifications
+
+REQUIREMENTS
+Education and Experience
+Minimum of a Diploma or Bachelor’s degree in Nursing and Midwifery, Public Health, Clinical Medicine, Community Development or any related field.
+At least 3 years’ experience supporting community health, RMNCAH or SRHR programmes at district or community level.
+Experience in working with DHMTs, health facilities and community structures such as HCACs, VHCs and youth groups.
+Experience in community mobilisation and data collection.
+Desirable – Experience with respectful maternity care, QI or Community Scorecards
+Skills and
+
+Competencies
+
+Good knowledge of the district health system and community structures
+Fluency in English and the local language of the district
+Integrity;
+Problem-solving;
+Ability to work under pressure;
+Ability to prioritize own workload and work with minimal supervision.
+Good organisational and record-keeping skills
+Proficiency in Microsoft Office
+Excellent interpersonal and stakeholder engagement skills
+Commitment to Amref’s values and principles including integrity, accountability, and respect
+Willingness to travel frequently to hard-to-reach communities
+Additional Information
+Please submit your CV or resume highlighting relevant skills and experience along with a cover letter detailing why you are the best fit for this position. The closing date for applications will be January 11, 2027 at 23:59
+Amref Health Africa
+does not charge applicants any fees
+at any stage of the recruitment and selection process. While vacancies may occasionally be advertised on external job boards, all legitimate opportunities are published on our official website and social media channels. Please note that official Amref communications will come from an
+@amref.org
+email address. If you are asked to make a payment in connection with an Amref recruitment process, please treat the request as fraudulent.
+Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/AmrefHealthAfrica4/744000169494499-project-associate-mzimba-district-rmncah-bridging-the-gap-project-,,Amref Health Africa,https://careersmw.com/wp-content/uploads/2026/12/Amref-Health-Africa.png,,,,https://jobs.smartrecruiters.com,,,https://careersmw.com/job/220219/,,
+Project Officer,fixed contract,,,"Lilongwe, Malawi",,,2027-01-11,"Company Description
 ABOUT AMREF HEALTH AFRICA
 Amref Health Africa was founded in 1957 and has since grown to become the largest African-based international health development organisation; currently implementing more than 180 programmes, reaching more than 40 million people across 35 African countries; and a staff complement of over 2,000. Headquartered in Nairobi, Kenya, Amref Health Africa has offices in ten countries in Africa – Burkina Faso, Ethiopia, Guinea (Conakry), Kenya, Malawi, Senegal, South Sudan, Tanzania, Uganda and Zambia. An additional eleven advocacy and fundraising offices are located in Europe and North America.
 Amref Health Africa is driven by its vision of
@@ -597,425 +844,4 @@ does not charge applicants any fees
 at any stage of the recruitment and selection process. While vacancies may occasionally be advertised on external job boards, all legitimate opportunities are published on our official website and social media channels. Please note that official Amref communications will come from an
 @amref.org
 email address. If you are asked to make a payment in connection with an Amref recruitment process, please treat the request as fraudulent.
-Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/AmrefHealthAfrica4/744000169494589-project-officer-rmncah-bridging-the-gap-project,,Amref Health Africa,https://jobsearchmalawi.com/wp-content/uploads/2026/12/Amref-Health-Africa-150x150-1.webp,,,,https://jobs.smartrecruiters.com,,,https://jobsearchmalawi.com/job/project-officer-rmncah-bridging-the-gap-project/,,
-Project Associate (Mzimba District)- RMNCAH – Bridging the Gap Project,Full Time,,,Mzimba,,2026-12-31,,"Lilongwe, Malawi
-Employees work in a hybrid mode
-Full-time
-Opportunity Type: Current Opening
-Company Description
-ABOUT AMREF HEALTH AFRICA
-Amref Health Africa was founded in 1957 and has since grown to become the largest African-based international health development organisation; currently implementing more than 180 programmes, reaching more than 40 million people across 35 African countries; and a staff complement of over 2,000. Headquartered in Nairobi, Kenya, Amref Health Africa has offices in ten countries in Africa – Burkina Faso, Ethiopia, Guinea (Conakry), Kenya, Malawi, Senegal, South Sudan, Tanzania, Uganda and Zambia. An additional eleven advocacy and fundraising offices are located in Europe and North America.
-Amref Health Africa is driven by its vision of
-‘
-Lasting health change in Africa’
-and its mission
-‘
-To catalyse and drive community-led and people-centred health systems while addressing social determinants of health’
-.
-We believe that the power to transform Africa’s health lies within its communities, and therefore strive to ensure that health systems are not only functional but that communities are empowered to hold these systems accountable for the delivery of quality and affordable health care.
-Job Description
-JOB PURPOSE
-This role will support a three-year project, Bridging the Gap: Advancing Access to RMNCAH and SRHR, to be implemented in Mzimba, Salima and Machinga districts from January 2027 to December 2029. The project aims to restore and expand equitable access to high-quality, respectful and people-centred reproductive, maternal, newborn, child and adolescent health (RMNCAH) and sexual and reproductive health and rights (SRHR) services for underserved communities. To achieve this, the project will support monthly integrated outreach clinics at 41 sites, youth-friendly outreach and a mobile clinic van; strengthen respectful maternity care (RMC) and quality improvement (QI) in health facilities; institutionalise community accountability through Community Scorecards; and generate evidence to sustain these gains within government systems.
-The Project Assistant will be based in the district and will work closely with the District Health Management Team, health facility in-charges and community structures to ensure day-to-day delivery of project activities. The Project Assistant, reporting to the Project Officer, will be accountable for the following functions:
-PRIMARY RESPONSIBILITIES
-Support the District Health Office to plan and implement monthly integrated outreach clinics and youth-friendly outreach clinics at project sites
-Coordinate community mobilisation ahead of outreach clinics with the Health Promotion Unit, HSAs, volunteers and community leaders
-Support district mentors and facility teams in the roll-out of respectful maternity care, including follow-up of trained health workers
-Support facility QI teams to hold regular meetings, track QI projects and document results
-Support Community Scorecard sessions, interface meetings and the follow-up of joint action plans with Health Centre Advisory Committees and facility in-charges
-Support supportive supervision, mentorship, death audits and quality of care assessments in the district
-Collect, verify and submit monthly project data and support data quality assessments
-Organise logistics for district activities, including venues, participants, allowances and timely reconciliation of advances
-Document activity reports, success stories and lessons learnt from the district
-Maintain good relationships with the District Health Office, health facilities, community structures and partners in the district
-
-Qualifications
-
-REQUIREMENTS
-Education and Experience
-Minimum of a Diploma or Bachelor’s degree in Nursing and Midwifery, Public Health, Clinical Medicine, Community Development or any related field.
-At least 3 years’ experience supporting community health, RMNCAH or SRHR programmes at district or community level.
-Experience in working with DHMTs, health facilities and community structures such as HCACs, VHCs and youth groups.
-Experience in community mobilisation and data collection.
-Desirable – Experience with respectful maternity care, QI or Community Scorecards
-Skills and
-
-Competencies
-
-Good knowledge of the district health system and community structures
-Fluency in English and the local language of the district
-Integrity;
-Problem-solving;
-Ability to work under pressure;
-Ability to prioritize own workload and work with minimal supervision.
-Good organisational and record-keeping skills
-Proficiency in Microsoft Office
-Excellent interpersonal and stakeholder engagement skills
-Commitment to Amref’s values and principles including integrity, accountability, and respect
-Willingness to travel frequently to hard-to-reach communities
-Additional Information
-Please submit your CV or resume highlighting relevant skills and experience along with a cover letter detailing why you are the best fit for this position. The closing date for applications will be January 11, 2027 at 23:59
-Amref Health Africa
-does not charge applicants any fees
-at any stage of the recruitment and selection process. While vacancies may occasionally be advertised on external job boards, all legitimate opportunities are published on our official website and social media channels. Please note that official Amref communications will come from an
-@amref.org
-email address. If you are asked to make a payment in connection with an Amref recruitment process, please treat the request as fraudulent.
-Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/AmrefHealthAfrica4/744000169494499-project-associate-mzimba-district-rmncah-bridging-the-gap-project-,,Amref Health Africa,https://jobsearchmalawi.com/wp-content/uploads/2026/12/Amref-Health-Africa-150x150-1.webp,,,,https://jobs.smartrecruiters.com,,,https://jobsearchmalawi.com/job/project-associate-mzimba-district-rmncah-bridging-the-gap-project/,,
-Airport Loader /Baggage Handler,full time 2,,,UAE,,,2027-01-03,"Position: Airport Loader /Baggage Handler
-Work Location: Dubai International Airport (DXB) or assigned airport facility, UAE.
-Eligible Nationality: African Nationals.
-Gender: Male.
-Age limit: 21 – 38 Years.
-Monthly Salary Dubai: 1,075 AED.
-Monthly Salary Abu Dhabi: AED 1,075 + AED 200 food allowance.
-Duty Hours: 8-10 Hours, subject to applicable labour law as well as the employment contract and Overtime to be provided as per UAE Labour laws.
-Overview
-Bespat Human Capital Management, is a Human Resource Recruitment and Management provider established to provide leading-edge people management solutions and consulting services to businesses, organizations and government. On behalf of our client, we are now looking for an Airport Loader or Baggage Handler.
-
-Job Purpose
-
-The Airport Loader will be responsible for the safe, efficient and timely handling of passenger baggage, cargo and other airport materials in accordance with airport safety, security and operational standards.
-
-Key Responsibilities
-
-Loading and unloading passenger baggage from aircraft baggage compartments.
-Transferring luggage between baggage conveyor belts, trolleys and aircraft.
-Sorting and arranging baggage according to flight numbers and destinations.
-Loading and unloading cargo, parcels and other airport materials.
-Operating baggage carts and ground-support equipment when trained and authorized.
-Handling passenger baggage carefully to prevent damage or loss.
-Following airport safety, security and operational procedures.
-Coordinating with supervisors and ground-handling team members.
-Ensuring timely completion of baggage loading and unloading operations.
-Maintaining cleanliness and safety in assigned working areas.
-Performing other related duties assigned by the supervisor.
-Educational
-
-Qualifications
-
-and Relevant Experience
-Holder of a Malawi School Certificate of Education (MSCE).
-Possesses a valid Passport.
-Physically fit and capable of lifting and handling heavy baggage.
-Basic English communication skills.
-Ability to work in shifts, including night shifts, weekends and public holidays.
-Ability to work outdoors under different weather conditions.
-Good teamwork, discipline and time management skills.
-Willingness to follow company policies and airport safety regulations.
-Employer Benefits
-UAE Employment Visa.
-Accommodation.
-Transportation.
-Medical Insurance.
-Joining Air ticket.
-Other applicable benefits in accordance with UAE Labour laws and the employment contract.
-Additional Food Allowance – Abu Dhabi Airport: Candidates assigned to Abu Dhabi Airport will receive an additional food allowance of AED 200 per month, bringing the total monthly remuneration to AED 1,275, excluding overtime.",https://careersmw.com/job/220212/,,Bespat Human Capital Management,https://careersmw.com/wp-content/uploads/2026/08/Bespat-150x150.jpeg.webp,,,,,,,https://careersmw.com/job/220212/,,
-Project Officer,Full time,,,Lilongwe,,2026-12-31,2027-01-11,"ABOUT AMREF HEALTH AFRICA
-Amref Health Africa was founded in 1957 and has since grown to become the largest African-based international health development organisation; currently implementing more than 180 programmes, reaching more than 40 million people across 35 African countries; and a staff complement of over 2,000. Headquartered in Nairobi, Kenya, Amref Health Africa has offices in ten countries in Africa – Burkina Faso, Ethiopia, Guinea (Conakry), Kenya, Malawi, Senegal, South Sudan, Tanzania, Uganda and Zambia. An additional eleven advocacy and fundraising offices are located in Europe and North America.
-Amref Health Africa is driven by its vision of ‘Lasting health change in Africa’ and its mission ‘To catalyse and drive community-led and people-centred health systems while addressing social determinants of health’. We believe that the power to transform Africa’s health lies within its communities, and therefore strive to ensure that health systems are not only functional but that communities are empowered to hold these systems accountable for the delivery of quality and affordable health care.
-Job Description
-JOB PURPOSE
-This role will support a three-year project, Bridging the Gap: Advancing Access to RMNCAH and SRHR, to be implemented in Mzimba, Salima and Machinga districts from January 2027 to December 2029. The project aims to restore and expand equitable access to high-quality, respectful and people-centred reproductive, maternal, newborn, child and adolescent health (RMNCAH) and sexual and reproductive health and rights (SRHR) services for underserved communities. To achieve this, the project will support monthly integrated outreach clinics at 41 sites, youth-friendly outreach and a mobile clinic van; strengthen respectful maternity care (RMC) and quality improvement (QI) in health facilities; institutionalise community accountability through Community Scorecards; and generate evidence to sustain these gains within government systems.
-The Project Officer will work closely with the Ministry of Health, the Reproductive Health Directorate, the Quality Management Directorate and the District Health Offices to ensure that project activities are government-led and aligned with national guidelines. The Project Officer, reporting to the Programs Manager – SRHR within the Malawi Country Office, will supervise the Project Assistants and the project driver and will be accountable for the following functions:
-Reports to: Programs Manager – SRHR
-JOB TYPE: Full Time
-Application Deadline: January 11, 2027 at 23:59
-POSITION: Project Officer – RMNCAH – Bridging the Gap Project
-KEY REQUIREMENTS
-Academic, Professional
-
-Qualifications and Experience
-
-Qualifications
-
-REQUIREMENTS
-Education and Experience
-Bachelor’s degree in Nursing and Midwifery, Public Health, Clinical Medicine or any related field. A Master’s degree is an added advantage.
-Registration with the relevant Malawi professional regulatory body, where applicable.
-At least 5 years’ experience in coordinating RMNCAH, SRHR or family planning programmes, including at district level.
-Proven experience in implementing respectful maternity care and facility quality improvement initiatives.
-Experience in facilitating Community Scorecards or other social accountability approaches.
-Proven ability to work with the Ministry of Health, DHMTs and community structures.
-Desirable – Certification in RMC, QI or as a Community Scorecard facilitator
-Personal Specification:
-Skills and
-
-Competencies
-
-In-depth knowledge of Malawi’s national RMNCAH and SRHR policies, guidelines and quality of care standards, including respectful maternity care
-Proven ability to deliver results under pressure and meet tight deadlines
-Self-driven, with the ability to prioritise competing demands and work independently with minimal supervision
-Excellent planning, coordination and budget management skills
-Outstanding interpersonal and stakeholder engagement skills, with the ability to build trust with and influence government and community partners
-Demonstrated commitment to Amref’s values of integrity, accountability and respect
-Desirable – Understanding of how climate affects community health, and experience designing and implementing approaches for climate-vulnerable communities
-DUTIES AND KEY RESPONSIBILITIES
-PRIMARY RESPONSIBILITIES
-Coordinate the planning, implementation and monitoring of project activities with the Ministry of Health and District Health Management Teams (DHMTs), in line with District Implementation Plans and log frame targets
-Coordinate with the Reproductive Health Directorate, the Quality Management Directorate and District Health Offices on respectful maternity care, quality improvement, Community Scorecards, capacity building and joint supportive supervision across project sites
-Represent Amref in national and district technical working groups, including the Safe Motherhood, RMNCAH and Quality of Care TWGs, to align the project with national priorities and share progress and learning
-Supervise and support the Project Assistants and the driver to ensure timely delivery of district activities and monitor budget burn rates
-Prepare activity budgets, fund requests and timely reconciliations, and ensure compliance with Amref policies and Government of Malawi allowance rates
-Prepare monthly, quarterly and annual reports, and work with the MEL Officer to document lessons learnt and best practices to inform scale-up
-Nurture good relationships with the Ministry of Health, District Health Offices, implementing partners and community structures
-HOW TO APPLY
-To apply for this job please visit
-jobs.smartrecruiters.com
-.
-Additional Information
-Please submit your CV or resume highlighting relevant skills and experience along with a cover letter detailing why you are the best fit for this position.
-Amref Health Africa does not charge applicants any fees at any stage of the recruitment and selection process. While vacancies may occasionally be advertised on external job boards, all legitimate opportunities are published on our official website and social media channels. Please note that official Amref communications will come from an @
-amref.org
-email address. If you are asked to make a payment in connection with an Amref recruitment process, please treat the request as fraudulent.
-Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/,,Amref Health Africa,,,,,https://jobs.smartrecruiters.com,,,https://www.careeradmw.com/jobs/project-officer-1798712934,,
-Project Associate,Full time,,,Mzimba,,2026-12-31,2027-01-11,"ABOUT AMREF HEALTH AFRICA
-Amref Health Africa was founded in 1957 and has since grown to become the largest African-based international health development organisation; currently implementing more than 180 programmes, reaching more than 40 million people across 35 African countries; and a staff complement of over 2,000. Headquartered in Nairobi, Kenya, Amref Health Africa has offices in ten countries in Africa – Burkina Faso, Ethiopia, Guinea (Conakry), Kenya, Malawi, Senegal, South Sudan, Tanzania, Uganda and Zambia. An additional eleven advocacy and fundraising offices are located in Europe and North America.
-Amref Health Africa is driven by its vision of ‘Lasting health change in Africa’ and its mission ‘To catalyse and drive community-led and people-centred health systems while addressing social determinants of health’. We believe that the power to transform Africa’s health lies within its communities, and therefore strive to ensure that health systems are not only functional but that communities are empowered to hold these systems accountable for the delivery of quality and affordable health care.
-Job Description
-JOB PURPOSE
-This role will support a three-year project, Bridging the Gap: Advancing Access to RMNCAH and SRHR, to be implemented in Mzimba, Salima and Machinga districts from January 2027 to December 2029. The project aims to restore and expand equitable access to high-quality, respectful and people-centred reproductive, maternal, newborn, child and adolescent health (RMNCAH) and sexual and reproductive health and rights (SRHR) services for underserved communities. To achieve this, the project will support monthly integrated outreach clinics at 41 sites, youth-friendly outreach and a mobile clinic van; strengthen respectful maternity care (RMC) and quality improvement (QI) in health facilities; institutionalise community accountability through Community Scorecards; and generate evidence to sustain these gains within government systems.
-The Project Assistant will be based in the district and will work closely with the District Health Management Team, health facility in-charges and community structures to ensure day-to-day delivery of project activities. The Project Assistant, reporting to the Project Officer, will be accountable for the following functions:
-Reports to: Project Officer
-JOB TYPE: Full-time
-Application Deadline: January 11, 2027 at 23:59
-POSITION: Project Associate (Mzimba District)- RMNCAH – Bridging the Gap Project
-KEY REQUIREMENTS
-Academic, Professional
-
-Qualifications and Experience
-
-Qualifications
-
-REQUIREMENTS
-Education and Experience
-Minimum of a Diploma or Bachelor’s degree in Nursing and Midwifery, Public Health, Clinical Medicine, Community Development or any related field.
-At least 3 years’ experience supporting community health, RMNCAH or SRHR programmes at district or community level.
-Experience in working with DHMTs, health facilities and community structures such as HCACs, VHCs and youth groups.
-Experience in community mobilisation and data collection.
-Desirable – Experience with respectful maternity care, QI or Community Scorecards
-Personal Specification:
-Skills and
-
-Competencies
-
-Good knowledge of the district health system and community structures
-Fluency in English and the local language of the district
-Integrity;
-Problem-solving;
-Ability to work under pressure;
-Ability to prioritize own workload and work with minimal supervision.
-Good organisational and record-keeping skills
-Proficiency in Microsoft Office
-Excellent interpersonal and stakeholder engagement skills
-Commitment to Amref’s values and principles including integrity, accountability, and respect
-Willingness to travel frequently to hard-to-reach communities
-DUTIES AND KEY RESPONSIBILITIES
-PRIMARY RESPONSIBILITIES
-Support the District Health Office to plan and implement monthly integrated outreach clinics and youth-friendly outreach clinics at project sites
-Coordinate community mobilisation ahead of outreach clinics with the Health Promotion Unit, HSAs, volunteers and community leaders
-Support district mentors and facility teams in the roll-out of respectful maternity care, including follow-up of trained health workers
-Support facility QI teams to hold regular meetings, track QI projects and document results
-Support Community Scorecard sessions, interface meetings and the follow-up of joint action plans with Health Centre Advisory Committees and facility in-charges
-Support supportive supervision, mentorship, death audits and quality of care assessments in the district
-Collect, verify and submit monthly project data and support data quality assessments
-Organise logistics for district activities, including venues, participants, allowances and timely reconciliation of advances
-Document activity reports, success stories and lessons learnt from the district
-Maintain good relationships with the District Health Office, health facilities, community structures and partners in the district
-HOW TO APPLY
-To apply for this job please visit
-jobs.smartrecruiters.com
-.
-Additional Information
-Please submit your CV or resume highlighting relevant skills and experience along with a cover letter detailing why you are the best fit for this position.
-Amref Health Africa does not charge applicants any fees at any stage of the recruitment and selection process. While vacancies may occasionally be advertised on external job boards, all legitimate opportunities are published on our official website and social media channels. Please note that official Amref communications will come from an @
-amref.org
-email address. If you are asked to make a payment in connection with an Amref recruitment process, please treat the request as fraudulent.
-Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/,,Amref Health Africa,,,,,https://jobs.smartrecruiters.com,,,https://www.careeradmw.com/jobs/project-associate,,
-Field Officers,Contract,,,,,2026-12-31,2027-01-08,"ABOUT ADRA MALAWI
-The Adventist Development and Relief Agency (ADRA)
-Malawi
-is a humanitarian organization committed to improving the well-being of communities through sustainable development and relief interventions. ADRA Malawi is part of the global ADRA network, the humanitarian arm of the Seventh-day Adventist Church, operating in 134 countries worldwide. ADRA delivers justice, compassion, and love through community-driven development and emergency relief initiatives.
-FIELD OFFICERS
-ADRA Malawi, with funding from World Vision Malawi, invites applications from suitably qualified and experienced individuals for three Field Officer positions under the four-year Hope for the Children Project, implemented through the Maziko IPF.
-PROJECT BACKGROUND
-The Hope for the Children Project will be implemented in six districts of Malawi’s Central Region: Ntchisi, Kasungu, Salima, Dowa, Mchinji and Dedza.
-The project seeks to improve the well-being of vulnerable households and children through strengthened livelihoods, household economic resilience, and improved health and nutrition. It will support households and communities to expand economic opportunities, strengthen food security and improve access to essential health and nutrition services, contributing to reduced morbidity and mortality associated with infectious diseases and malnutrition.
-Duty stations (one cluster each):
-Dedza & Salima
-Kasungu & Mchinji
-Ntchisi & Dowa
-1-year contract, renewable; 4-year project
-KEY RESPONSIBILITIES
-Livelihoods
-Implement livelihoods activities in two districts.
-Support savings groups and income generation.
-Promote sustainable agriculture and food security.
-Build community capacity and work with stakeholders.
-Monitor, report and uphold safeguarding.
-Health
-Implement health and nutrition activities in two districts.
-Promote disease prevention, hygiene and child health.
-Build caregiver capacity and support referrals.
-Work with district health offices and facilities.
-Monitor, report and uphold safeguarding.",https://jobsearchmalawi.com/job/field-officers/#,,The Adventist Development and Relief Agency (ADRA) Malawi,,,,,,,,https://www.careeradmw.com/jobs/field-officers-3348,,
-Multiple Vacancies,Full time,,,Lilongwe,,2026-12-31,2027-01-07,"TECHPLUS SOLUTIONS – WE ARE HIRING
-TechPlus Solutions, a Blantyre-based ICT and technical solutions company, is growing its team. We are looking for skilled, reliable people for the three positions below.
-1. Electrical and Power Backup Technician
-
-Responsibilities
-
-Install and maintain building wiring, distribution boards and earthing.
-Install and service inverters, solar systems, batteries and UPS units.
-Test, commission and hand over completed works.
-
-Requirements
-
-Diploma or certificate in electrical engineering (TEVET trade test or equivalent).
-At least 2 years of practical experience.
-Knowledge of electrical safety standards.
-2. ICT and Security Systems Technician
-
-Responsibilities
-
-Carry out structured cabling, fibre termination and Wi-Fi installation.
-Install and configure IP and analogue CCTV systems.
-Install and set up biometric and access control systems (fingerprint, face recognition, card readers, door controllers).
-Test, commission and hand over completed works.
-
-Requirements
-
-Diploma or certificate in electronics, ICT or a related field.
-At least 2 years of practical experience in networking, CCTV or access control.
-Ability to configure devices and troubleshoot faults.
-For Both Technician Positions
-Ability to read basic drawings and work to specification.
-Commitment to safety, neatness and meeting deadlines.
-Willingness to travel to project sites across
-Malawi
-.
-A valid driving licence is an added advantage.
-3. Administrative Assistant
-
-Responsibilities
-
-Run the day-to-day office administration.
-Welcome clients and visitors, and answer calls and enquiries.
-Handle petty cash, keep records and prepare payment vouchers.
-Keep staff files, attendance records and leave records.
-Prepare letters, quotations and other documents, and keep the filing up to date.
-Follow up on utility bills, rentals and supplier paperwork.
-Support the Managing Director and the management team.
-
-Requirements
-
-Diploma or certificate in Business Administration, Secretarial Studies, Accounting or a related field.
-At least 2 years’ experience in an office or administration role.
-Good computer skills (Word, Excel, email).
-Good communication in English and Chichewa.
-Honest, discreet and able to handle confidential information.
-Basic bookkeeping knowledge and petty cash experience are an added advantage.
-HOW TO APPLY
-Send your CV, copies of certificates and contact details of two job-related referees (for example, former employers or supervisors) to:
-recruitment@techplussolutions.mw
-Use the position title in the email subject line.
-DEADLINE
-7 January 2027
-Only shortlisted candidates will be contacted.",https://jobsearchmalawi.com/job/multiple-positions-28/#,,TechPlus Solutions,,,,,,,,https://www.careeradmw.com/jobs/multiple-vacancies-1798702067,,
-Airport Loader /Baggage Handler,Full time,,,,,2026-12-31,2027-01-03,"POSITION: Airport Loader /Baggage Handler
-Location: Dubai International Airport (DXB) or assigned airport facility, UAE.
-Overview
-Bespat Human Capital Management, is a Human Resource Recruitment and Management provider established to provide leading-edge people management solutions and consulting services to businesses, organizations and government. On behalf of our client, we are now looking for an Airport Loader or Baggage Handler.
-
-Job Purpose
-
-The Airport Loader will be responsible for the sate, efficient and timely handling of passenger baggage, cargo and other airport materials in accordance with airport safety, security and operational standards.
-
-Key Responsibilities
-
-Loading and unloading passenger baggage from aircraft baggage compartments.
-Transferring luggage between baggage conveyor belts, trolleys and aircraft.
-Sorting and arranging baggage according to flight numbers and destinations.
-Loading and unloading cargo, parcels and other airport materials.
-Operating baggage carts and ground-support equipment when trained and authorized.
-Handling passenger baggage carefully to prevent damage or loss.
-Following airport safety, security and operational procedures.
-Coordinating with supervisors and ground-handling team members.
-Ensuring timely completion of baggage loading and unloading operations.
-Maintaining cleanliness and safety in assigned working areas.
-Performing other related duties assigned by the supervisor.",https://www.careeradmw.com/jobs/airport-loader-baggage-handler,,Bespat Human Capital Management,,,,,,,,https://www.careeradmw.com/jobs/airport-loader-baggage-handler,,
-Finance Intern,Internship,,,Lilongwe,,2026-12-31,2027-01-03,"VACANCY – FINANCE INTERN
-Organisation:
-Mthunzi Trust
-Location:
-Lilongwe
-JOB OVERVIEW
-Mthunzi Trust is inviting applications from suitably qualified, motivated and detail-oriented individuals to fill the position of Finance Intern.
-The successful candidate will support the organisation’s finance and administrative functions while gaining practical experience in accounting, financial management and organisational financial procedures.
-KEY RESPONSIBILITIES
-Assist in maintaining accurate financial records and documentation.
-Support the preparation of payment vouchers, receipts and invoices.
-Assist in preparing financial reports, budgets and expenditure summaries.
-Support petty cash management and bank reconciliations.
-Monitor expenditure against approved budgets.
-Assist in organising financial documents for audits and accountability purposes.
-Perform other finance-related duties as assigned.
-QUALIFICATIONS AND REQUIREMENTS
-Diploma or Certificate in Accounting, Finance, Business Administration or a related field.
-Basic understanding of accounting principles and financial management.
-Knowledge of accounting software such as QuickBooks will be an added advantage.
-Good communication skills.
-Ability to work effectively as part of a team.
-HOW TO APPLY
-Interested candidates should submit the following documents:
-Application letter.
-Updated Curriculum Vitae (CV).
-Copies of relevant academic certificates and transcripts.
-Copy of National Identity Card.
-Applications should be sent via email to:
-Email:
-mthunzitrust.mw@gmail.com
-Copy to (CC):
-joelchirwa@mthunzitrust.org
-phillemonbanda@mthunzitrust.org
-Email Subject:
-Application for Finance Intern Position
-APPLICATION DEADLINE
-3 January 2027",mthunzitrust.mw@gmail.com,,Mnthuzi trust,,,,,,,,https://www.careeradmw.com/jobs/finance-intern-1798701032,,
-Printer Technician,Full time,,,Lilongwe,,2026-12-31,2027-01-15,"VACANCY – PRINTER TECHNICIAN
-ETAL ENTERPRISES
-Location:
-Lilongwe
-REQUIREMENT
-Minimum of 2 years’ sales experience.
-RESPONSIBILITIES
-Maintain and repair printing machines.
-Troubleshoot technical faults.
-Operate printers and cutting plotters.
-Perform routine machine servicing.
-Ensure quality printing and efficient production.
-HOW TO APPLY
-Send your CV to:
-info@etalenterprisesmw.com
-DEADLINE
-15 January 2027
-Only shortlisted candidates will be contacted.",info@etalenterprisesmw.com,,Etal Enterprise,,,,,,,,https://www.careeradmw.com/jobs/printer-technician,,
-Multiple Positions,Full time,,,Lilongwe,,2026-12-31,2027-01-06,"WE ARE HIRING – PASSION PROJECTS
-AVAILABLE POSITIONS
-Finance Officer
-Monitoring and Evaluation Officer
-Multimedia Documentation Officers
-REQUIREMENTS
-Diploma or Degree related to the positions above.
-Strong computer, data analysis and report writing skills, with high integrity and attention to details.
-HOW TO APPLY
-Send your CV and
-
-Qualifications
-
-to:
-passionprojectsmw@gmail.com
-APPLICATION DEADLINE
-6 January 2027
-CONTACT NUMBERS
-+265 899 924 932
-+265 997 286 207",passionprojectsmw@gmail.com,,Passion Projects,,,,,,,,https://www.careeradmw.com/jobs/multiple-positions-1798699538,,
+Amref Health Africa is committed to safeguarding and promoting the welfare of children, young people and vulnerable adults and expects all staff to share this commitment. Amref Health Africa is dedicated to diversity and is an equal-opportunity employer with a non-smoking environment policy.",https://jobs.smartrecruiters.com/AmrefHealthAfrica4/744000169494589-project-officer-rmncah-bridging-the-gap-project,,Amref Health Africa,https://careersmw.com/wp-content/uploads/2026/12/Amref-Health-Africa.png,,,,https://jobs.smartrecruiters.com,,,https://careersmw.com/job/220218/,,
